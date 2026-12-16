@@ -26,6 +26,46 @@ body {
   padding-bottom: var(--safe-bottom);
 }
 
+html[lang="en"] body {
+  font-family: var(--font-latin);
+  line-height: 1.68;
+}
+
+html[lang="en"] .opening-title,
+html[lang="en"] .opening-tagline,
+html[lang="en"] .section-title,
+html[lang="en"] .signature-quote p,
+html[lang="en"] .nav-brand-title {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* Language Switcher */
+.lang-switcher {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(176, 138, 69, 0.1);
+  border: 1px solid var(--border-gold-strong);
+  border-radius: 10px;
+  padding: 3px;
+  gap: 2px;
+}
+
+.lang-btn {
+  min-height: 32px;
+  padding: 0 11px;
+  border-radius: 7px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--warm-ivory-muted);
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.lang-btn.active {
+  background: var(--antique-gold);
+  color: #171514;
+}
+
 img, video {
   display: block;
   max-width: 100%;
@@ -771,7 +811,7 @@ button {
 .fact-table th,
 .fact-table td {
   padding: 14px 18px;
-  text-align: right;
+  text-align: start;
   border-bottom: 1px solid rgba(176, 138, 69, 0.14);
   font-size: 0.92rem;
 }

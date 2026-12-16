@@ -25,12 +25,12 @@ class NostalgiaVideoPlayer {
 
           <button type="button" class="player-big-play" aria-label="تشغيل الفيديو">
             <span class="player-play-circle"><i class="fa-solid fa-play"></i></span>
-            <span class="player-big-label">${c.title}</span>
+            <span class="player-big-label js-big-title">${c.title}</span>
           </button>
 
           <div class="player-error-fallback" hidden>
             <i class="fa-solid fa-film" style="font-size:2rem;color:#B08A45;margin-bottom:10px;"></i>
-            <strong>تعذّر تحميل ملف الفيديو</strong>
+            <strong class="js-missing">تعذّر تحميل ملف الفيديو</strong>
             <span class="latin" style="font-size:0.8rem;opacity:0.75;">${c.src}</span>
           </div>
         </div>
@@ -48,7 +48,7 @@ class NostalgiaVideoPlayer {
               <input type="range" class="player-volume-slider js-vol" min="0" max="1" step="0.05" value="1" aria-label="مستوى الصوت">
               <button type="button" class="player-ctrl-btn js-fs" aria-label="ملء الشاشة"><i class="fa-solid fa-expand"></i></button>
             </div>
-            <span style="font-size:0.84rem;font-weight:700;color:var(--antique-gold-light);">${c.title}</span>
+            <span class="js-bar-title" style="font-size:0.84rem;font-weight:700;color:var(--antique-gold-light);">${c.title}</span>
           </div>
         </div>
       </div>
@@ -65,6 +65,20 @@ class NostalgiaVideoPlayer {
     this.dur = this.container.querySelector('.js-dur');
     this.fsBtn = this.container.querySelector('.js-fs');
     this.errBox = this.container.querySelector('.player-error-fallback');
+  }
+
+  setLocale(p) {
+    this.shell.setAttribute('aria-label', p.title);
+    this.video.setAttribute('aria-label', p.title);
+    this.bigPlay.setAttribute('aria-label', p.play);
+    this.container.querySelector('.js-big-title').textContent = p.title;
+    this.container.querySelector('.js-bar-title').textContent = p.title;
+    this.container.querySelector('.js-missing').textContent = p.missing;
+    this.seek.setAttribute('aria-label', p.seek);
+    this.vol.setAttribute('aria-label', p.volume);
+    this.fsBtn.setAttribute('aria-label', p.fullscreen);
+    this.playBtn.setAttribute('aria-label', !this.video.paused ? p.pause : p.play);
+    this.muteBtn.setAttribute('aria-label', this.video.muted ? p.unmute : p.mute);
   }
 
   toggle() {

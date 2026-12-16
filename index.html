@@ -20,10 +20,10 @@
   <meta name="twitter:image" content="https://mostafaelshorbagyofficial.github.io/Nostalgia_Zaman_Program_Pitch/assets/logos/promedia-logo.jpeg">
   <link rel="icon" type="image/jpeg" href="assets/logos/promedia-logo.jpeg">
 
-  <!-- Expressive Classic Arabic Display (Amiri) + Modern Arabic Body (IBM Plex Sans Arabic) + Latin (Plus Jakarta Sans) -->
+  <!-- Bilingual Fonts: Amiri (AR Display), IBM Plex Sans Arabic (AR Body), Cormorant Garamond (EN Display), Plus Jakarta Sans (EN Body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 
   <link rel="stylesheet" href="css/tokens.css">
@@ -32,11 +32,11 @@
 </head>
 <body>
 
-  <!-- FIXED EXECUTIVE NAVIGATION -->
+  <!-- FIXED CONTINUOUS-SCROLL NAVIGATION WITH BILINGUAL SWITCHER -->
   <header class="nz-nav">
     <div class="nz-nav-inner">
       <div class="nav-brand">
-        <a href="#sec-01" class="nav-brand-title">نوستالجيا زمان</a>
+        <a href="#sec-01" class="nav-brand-title" id="navBrandTitle">نوستالجيا زمان</a>
         <span class="nav-section-pill" id="navSectionPill">البداية</span>
       </div>
 
@@ -60,6 +60,10 @@
       </nav>
 
       <div class="nav-actions">
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-lang="ar">العربية</button>
+          <button type="button" class="lang-btn" data-lang="en">English</button>
+        </div>
         <button type="button" class="nav-btn nav-menu-toggle" id="mobileMenuBtn" title="القائمة" aria-label="فتح القائمة"><i class="fa-solid fa-bars"></i></button>
       </div>
     </div>
@@ -70,41 +74,39 @@
 
   <main>
 
-    <!-- ======================================================================
-         SECTION 01 — CINEMATIC OPENING
-         ====================================================================== -->
+    <!-- 01 — OPENING -->
     <section class="nz-section opening-section" id="sec-01" data-sec="01" data-title="البداية" data-nav="opening">
       <div class="container">
         <div class="opening-stage">
           <div class="cobrand-row">
             <div class="logo-frame">
               <div class="logo-box logo-box--white">
-                <img src="assets/logos/promedia-logo.jpeg" alt="شعار شركة ProMedia للإنتاج الإعلامي والتسويق">
+                <img src="assets/logos/promedia-logo.jpeg" alt="ProMedia">
               </div>
-              <span class="logo-caption">إنتاج: <span class="latin">ProMedia</span> للإنتاج الإعلامي والتسويق</span>
+              <span class="logo-caption" data-i18n="s01.capPm">إنتاج: ProMedia للإنتاج الإعلامي والتسويق</span>
             </div>
             <div class="cobrand-sep" aria-hidden="true"></div>
             <div class="logo-frame">
               <div class="logo-box logo-box--alaraby">
-                <img src="assets/logos/alaraby-logo.webp" alt="شعار منصة التلفزيون العربي">
+                <img src="assets/logos/alaraby-logo.webp" alt="Alaraby TV / Alaraby+">
               </div>
-              <span class="logo-caption">مقدم إلى: منصة التلفزيون العربي</span>
+              <span class="logo-caption" data-i18n="s01.capAr">مقدم إلى: منصة التلفزيون العربي</span>
             </div>
           </div>
 
-          <h1 class="opening-title">نوستالجيا زمان</h1>
-          <p class="opening-tagline">حكايات لم تُروَ عن نجوم الزمن الجميل</p>
+          <h1 class="opening-title" data-i18n="s01.title">نوستالجيا زمان</h1>
+          <p class="opening-tagline" data-i18n="s01.tagline">حكايات لم تُروَ عن نجوم الزمن الجميل</p>
 
           <div class="opening-meta-grid">
-            <span class="meta-badge">مقترح برنامج ترفيهي ثقافي فني</span>
-            <span class="meta-badge">إنتاج: <span class="latin">ProMedia</span> للإنتاج الإعلامي والتسويق</span>
-            <span class="meta-badge">مقدم إلى: منصة التلفزيون العربي</span>
-            <span class="meta-badge">الموسم الأول: 10 حلقات</span>
-            <span class="meta-badge">مدة الحلقة: 30 دقيقة</span>
+            <span class="meta-badge" data-i18n="s01.b1">مقترح برنامج ترفيهي ثقافي فني</span>
+            <span class="meta-badge" data-i18n="s01.b2">إنتاج: ProMedia للإنتاج الإعلامي والتسويق</span>
+            <span class="meta-badge" data-i18n="s01.b3">مقدم إلى: منصة التلفزيون العربي</span>
+            <span class="meta-badge" data-i18n="s01.b4">الموسم الأول: 10 حلقات</span>
+            <span class="meta-badge" data-i18n="s01.b5">مدة الحلقة: 30 دقيقة</span>
           </div>
 
           <a href="#sec-02" class="btn-gold">
-            <span>ابدأ العرض التقديمي</span>
+            <span data-i18n="s01.cta">ابدأ العرض التقديمي</span>
             <i class="fa-solid fa-arrow-down"></i>
           </a>
         </div>
@@ -113,21 +115,19 @@
 
     <div class="film-strip-bar" aria-hidden="true"></div>
 
-    <!-- ======================================================================
-         SECTION 02 — PROMEDIA INTRODUCTION & OFFICIAL SHOWREEL
-         ====================================================================== -->
+    <!-- 02 — PROMEDIA INTRODUCTION & OFFICIAL SHOWREEL -->
     <section class="nz-section nz-section--brown" id="sec-02" data-sec="02" data-title="من نحن؟ — ProMedia" data-nav="promedia">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">02</span><span>الجهة المنتجة</span></div>
+          <div class="section-kicker"><span class="section-num-pill">02</span><span data-i18n="s02.kicker">الجهة المنتجة</span></div>
           <div style="display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-bottom:18px;">
             <div style="background:#FFFFFF;padding:10px 18px;border-radius:12px;display:inline-flex;">
               <img src="assets/logos/promedia-logo.jpeg" alt="ProMedia" style="height:46px;width:auto;object-fit:contain;">
             </div>
-            <h2 class="section-title" style="margin:0;">من نحن؟ — <span class="latin">ProMedia</span></h2>
+            <h2 class="section-title" style="margin:0;" data-i18n="s02.title">من نحن؟ — ProMedia</h2>
           </div>
-          <p class="section-lead">
-            <strong><span class="latin">ProMedia</span> للإنتاج الإعلامي والتسويق</strong> هي الجهة المسؤولة عن تطوير وإنتاج مقترح برنامج «نوستالجيا زمان»، بدءًا من صياغة المعالجة التحريرية والدرامية وبناء الهوية البصرية، مرورًا بالإنتاج والتصوير والمونتاج، وصولًا إلى تصميم منظومة المحتوى الرقمي المصاحب للعرض التلفزيوني.
+          <p class="section-lead" data-i18n="s02.lead">
+            ProMedia للإنتاج الإعلامي والتسويق هي الجهة المسؤولة عن تطوير وإنتاج مقترح برنامج «نوستالجيا زمان»، بدءًا من صياغة المعالجة التحريرية والدرامية وبناء الهوية البصرية، مرورًا بالإنتاج والتصوير والمونتاج، وصولًا إلى تصميم منظومة المحتوى الرقمي المصاحب للعرض التلفزيوني.
           </p>
         </div>
 
@@ -135,108 +135,97 @@
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 03 — PROGRAM IDENTITY
-         ====================================================================== -->
+    <!-- 03 — PROGRAM IDENTITY & PROPOSED ALARABY+ TREATMENT -->
     <section class="nz-section nz-section--charcoal" id="sec-03" data-sec="03" data-title="هوية البرنامج" data-nav="promedia">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">03</span><span>هوية البرنامج</span></div>
-          <h2 class="section-title">نوستالجيا زمان</h2>
-          <p class="opening-tagline" style="font-size:1.45rem;margin-bottom:0;">حكايات لم تُروَ عن نجوم الزمن الجميل</p>
+          <div class="section-kicker"><span class="section-num-pill">03</span><span data-i18n="s03.kicker">هوية البرنامج</span></div>
+          <h2 class="section-title" data-i18n="s03.title">نوستالجيا زمان</h2>
+          <p class="opening-tagline" style="font-size:1.45rem;margin-bottom:0;" data-i18n="s03.tagline">حكايات لم تُروَ عن نجوم الزمن الجميل</p>
         </div>
 
         <div class="split-2">
           <table class="fact-table">
             <tbody>
-              <tr><th>اسم البرنامج</th><td>نوستالجيا زمان</td></tr>
-              <tr><th>التصنيف</th><td>ترفيهي – ثقافي – فني</td></tr>
-              <tr><th>المنصة</th><td>التلفزيون العربي</td></tr>
-              <tr><th>الإنتاج</th><td><span class="latin">ProMedia</span></td></tr>
-              <tr><th>المقدم المقترح</th><td>محمود مهدي أو محمد طاهر</td></tr>
-              <tr><th>الموسم</th><td>الأول</td></tr>
-              <tr><th>عدد الحلقات</th><td>10 حلقات</td></tr>
-              <tr><th>مدة الحلقة</th><td>30 دقيقة</td></tr>
-              <tr><th>اللغة</th><td>العربية</td></tr>
-              <tr><th>الجمهور المستهدف</th><td>الجمهور العربي بمختلف أجياله</td></tr>
+              <tr><th data-i18n="s03.t1k">اسم البرنامج</th><td data-i18n="s03.t1v">نوستالجيا زمان</td></tr>
+              <tr><th data-i18n="s03.t2k">التصنيف</th><td data-i18n="s03.t2v">ترفيهي – ثقافي – فني</td></tr>
+              <tr><th data-i18n="s03.t3k">المنصة</th><td data-i18n="s03.t3v">التلفزيون العربي</td></tr>
+              <tr><th data-i18n="s03.t4k">الإنتاج</th><td data-i18n="s03.t4v">ProMedia</td></tr>
+              <tr><th data-i18n="s03.t5k">المقدم المقترح</th><td data-i18n="s03.t5v">محمود مهدي أو محمد طاهر</td></tr>
+              <tr><th data-i18n="s03.t6k">الموسم</th><td data-i18n="s03.t6v">الأول</td></tr>
+              <tr><th data-i18n="s03.t7k">عدد الحلقات</th><td data-i18n="s03.t7v">10 حلقات</td></tr>
+              <tr><th data-i18n="s03.t8k">مدة الحلقة</th><td data-i18n="s03.t8v">30 دقيقة</td></tr>
+              <tr><th data-i18n="s03.t9k">اللغة</th><td data-i18n="s03.t9v">العربية</td></tr>
+              <tr><th data-i18n="s03.t10k">الجمهور المستهدف</th><td data-i18n="s03.t10v">الجمهور العربي بمختلف أجياله</td></tr>
             </tbody>
           </table>
 
-          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/film-reel.jpg" data-cap="شريط سينمائي كلاسيكي — مرجع بصري لهوية نوستالجيا زمان" style="aspect-ratio:4/3;">
-            <img src="assets/archive/film-reel.jpg" alt="شريط سينمائي كلاسيكي">
-            <div class="archival-caption">ذاكرة قديمة تُعاد قراءتها بعدسة تلفزيونية معاصرة</div>
+          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/film-reel.jpg" data-cap="Classic 35mm Cinema Film Reel" style="aspect-ratio:4/3;">
+            <img src="assets/archive/film-reel.jpg" alt="Classic 35mm Film Reel">
+            <div class="archival-caption" data-i18n="s03.reelCap">ذاكرة قديمة تُعاد قراءتها بعدسة تلفزيونية معاصرة</div>
           </div>
         </div>
 
-        <!-- Distinction between Alaraby TV & Proposed Alaraby+ Visual Treatment -->
         <div class="alaraby-concept-grid">
           <div class="alaraby-concept-card">
-            <div class="card-num">الشعار الرسمي المرفق · مرجع الهوية</div>
+            <div class="card-num" data-i18n="s03.officialBadge">الشعار الرسمي المرفق · مرجع الهوية</div>
             <div style="background:#02083D;border-radius:12px;padding:20px;display:flex;justify-content:center;align-items:center;">
-              <img src="assets/logos/alaraby-logo.webp" alt="الشعار الرسمي المرفق لمنصة العربي+" style="max-height:70px;object-fit:contain;">
+              <img src="assets/logos/alaraby-logo.webp" alt="Alaraby+ Official Supplied Reference" style="max-height:70px;object-fit:contain;">
             </div>
-            <p style="font-size:0.84rem;color:var(--sepia);">المرجع الرسمي المرفق لمنصة <strong>العربي+</strong> الرقمية المرتبطة بشبكة <strong>التلفزيون العربي</strong>.</p>
+            <p style="font-size:0.84rem;color:var(--sepia);" data-i18n="s03.officialNote">المرجع الرسمي المرفق لمنصة العربي+ الرقمية المرتبطة بشبكة التلفزيون العربي.</p>
           </div>
           <div class="alaraby-concept-card">
-            <div class="card-num">تصور بصري مقترح للعرض فقط · Proposed Alaraby+ Treatment</div>
-            <div class="alaraby-plus-mockup" aria-label="تصور بصري مقترح لهوية العربي+ للعرض التقديمي">
+            <div class="card-num" data-i18n="s03.conceptBadge">تصور بصري مقترح للعرض فقط · Proposed Alaraby+ Treatment</div>
+            <div class="alaraby-plus-mockup" aria-label="Proposed Alaraby+ Presentation Treatment">
               <span class="alaraby-plus-ar">العربي<span class="alaraby-plus-sign">+</span></span>
               <span class="alaraby-plus-en">ALARABY+</span>
             </div>
-            <p style="font-size:0.84rem;color:var(--sepia);">استكشاف بصري مقترح لدمج الاسم العربي واللاتيني لمنصة البث الرقمي داخل العرض فقط، وليس شعارًا رسميًا معتمدًا.</p>
+            <p style="font-size:0.84rem;color:var(--sepia);" data-i18n="s03.conceptNote">استكشاف بصري مقترح لدمج الاسم العربي واللاتيني لمنصة البث الرقمي داخل العرض فقط، وليس شعارًا رسميًا معتمدًا.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 04 — PRESENTER PROFILES (TWO UNCONFIRMED ALTERNATIVES)
-         ====================================================================== -->
+    <!-- 04 — PRESENTER PROFILES -->
     <section class="nz-section nz-section--brown" id="sec-04" data-sec="04" data-title="المقدمون المقترحون" data-nav="presenters">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">04</span><span>خيارات التقديم المقترحة</span></div>
-          <h2 class="section-title">المقدمون المقترحون للبرنامج</h2>
-          <p class="section-lead">
-            يُطرح اسمان بارزان في مجال محتوى السينما والترفيه كخيارين بديلين قيد دراسة منصة التلفزيون العربي، ولم يتم التعاقد أو التأكيد النهائي مع أي منهما بعد.
-          </p>
+          <div class="section-kicker"><span class="section-num-pill">04</span><span data-i18n="s04.kicker">خيارات التقديم المقترحة</span></div>
+          <h2 class="section-title" data-i18n="s04.title">المقدمون المقترحون للبرنامج</h2>
+          <p class="section-lead" data-i18n="s04.lead">يُطرح اسمان بارزان في مجال محتوى السينما والترفيه كخيارين بديلين قيد دراسة منصة التلفزيون العربي، ولم يتم التعاقد أو التأكيد النهائي مع أي منهما بعد.</p>
         </div>
 
         <!-- OPTION A: MAHMOUD MAHDY -->
         <article class="presenter-card">
           <div class="presenter-banner">
-            <img src="assets/presenters/mahmoud-mahdy-banner.jpg" alt="غلاف قناة فيلم جامد — محمود مهدي">
+            <img src="assets/presenters/mahmoud-mahdy-banner.jpg" alt="Film Gamed — Mahmoud Mahdy">
           </div>
           <div class="presenter-body">
             <div class="presenter-photo-col">
-              <div class="presenter-avatar js-lightbox" data-src="assets/presenters/mahmoud-mahdy-banner.jpg" data-cap="محمود مهدي — قناة فيلم جامد (Film Gamed)">
-                <img src="assets/presenters/mahmoud-mahdy-avatar.jpg" alt="شعار قناة فيلم جامد — محمود مهدي">
+              <div class="presenter-avatar js-lightbox" data-src="assets/presenters/mahmoud-mahdy-banner.jpg" data-cap="Mahmoud Mahdy — Film Gamed">
+                <img src="assets/presenters/mahmoud-mahdy-avatar.jpg" alt="Film Gamed — Mahmoud Mahdy">
               </div>
-              <button type="button" class="btn-outline js-lightbox" data-src="assets/presenters/filmgamed-channel-ref.jpeg" data-cap="لقطة مرجعية رسمية لقناة Film Gamed على يوتيوب (857 ألف مشترك · 1.1 ألف فيديو)">
+              <button type="button" class="btn-outline js-lightbox" data-src="assets/presenters/filmgamed-channel-ref.jpeg" data-cap="Film Gamed YouTube Channel (@FilmGamed · 857K subscribers)">
                 <i class="fa-solid fa-image"></i>
-                <span>عرض لقطة القناة المرجعية</span>
+                <span data-i18n="s04.refBtn">عرض لقطة القناة المرجعية</span>
               </button>
             </div>
 
             <div>
-              <span class="presenter-option-badge">الخيار المقترح (أ) · غير مؤكد نهائيًا</span>
-              <h3 style="font-family:var(--font-display);font-size:2rem;margin-bottom:4px;">محمود مهدي <span class="latin" style="font-size:1.1rem;color:var(--sepia);font-weight:600;">— Mahmoud Mahdy</span></h3>
-              <div style="font-size:0.9rem;color:var(--antique-gold-light);font-weight:700;margin-bottom:14px;">
-                فيلم جامد — <span class="latin">Film Gamed</span> (<span class="latin">@FilmGamed</span> · 857 ألف مشترك · 1.1 ألف فيديو)
-              </div>
-              <p style="color:var(--warm-ivory-muted);margin-bottom:14px;">
-                صانع محتوى وناقد سينمائي ومؤسس قناة وموقع «فيلم جامد»، التي تُعد من أبرز القنوات العربية المتخصصة في استعراض ومناقشة الأفلام وتقديم قوائم وتصنيفات سينمائية بأسلوب تحليلي متماسك وحضور واضح أمام الكاميرا.
-              </p>
+              <span class="presenter-option-badge" data-i18n="s04.optA">الخيار المقترح (أ) · غير مؤكد نهائيًا</span>
+              <h3 style="font-family:var(--font-display);font-size:2rem;margin-bottom:4px;" data-i18n="s04.nameA">محمود مهدي — Mahmoud Mahdy</h3>
+              <div style="font-size:0.9rem;color:var(--antique-gold-light);font-weight:700;margin-bottom:14px;" data-i18n="s04.chanA">فيلم جامد — Film Gamed (@FilmGamed · 857 ألف مشترك · 1.1 ألف فيديو)</div>
+              <p style="color:var(--warm-ivory-muted);margin-bottom:14px;" data-i18n="s04.bioA">صانع محتوى وناقد سينمائي ومؤسس قناة وموقع «فيلم جامد»، التي تُعد من أبرز القنوات العربية المتخصصة في استعراض ومناقشة الأفلام وتقديم قوائم وتصنيفات سينمائية بأسلوب تحليلي متماسك وحضور واضح أمام الكاميرا.</p>
               <div class="archive-card" style="background:rgba(23,21,20,0.6);padding:16px;margin-bottom:16px;">
-                <strong style="color:var(--antique-gold-light);display:block;font-size:0.82rem;margin-bottom:4px;">ملاءمته لمشروع «نوستالجيا زمان»</strong>
-                <p style="font-size:0.88rem;">خبرة ممتدة في القراءة النقدية والسينمائية والربط بين الأعمال الفنية وسياقها التاريخي، مع قدرة قوية على الحكي المنظم والحفاظ على قيمة المعلومة الفنية.</p>
+                <strong style="color:var(--antique-gold-light);display:block;font-size:0.82rem;margin-bottom:4px;" data-i18n="s04.fitTitleA">ملاءمته لمشروع «نوستالجيا زمان»</strong>
+                <p style="font-size:0.88rem;" data-i18n="s04.fitA">خبرة ممتدة في القراءة النقدية والسينمائية والربط بين الأعمال الفنية وسياقها التاريخي، مع قدرة قوية على الحكي المنظم والحفاظ على قيمة المعلومة الفنية.</p>
               </div>
               <div class="social-row">
-                <a href="https://www.youtube.com/@FilmGamed" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-youtube"></i> قناة يوتيوب الرسمية</a>
+                <a href="https://www.youtube.com/@FilmGamed" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-youtube"></i> <span data-i18n="s04.ytBtn">قناة يوتيوب الرسمية</span></a>
                 <a href="https://filmgamed.com" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-solid fa-globe"></i> <span class="latin">filmgamed.com</span></a>
-                <a href="https://www.instagram.com/mmahdy78" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-instagram"></i> إنستغرام</a>
-                <a href="https://www.facebook.com/filmgamed" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-facebook"></i> فيسبوك</a>
-                <a href="https://twitter.com/MahmoudMahdy" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-x-twitter"></i> منصة X</a>
+                <a href="https://www.instagram.com/mmahdy78" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-instagram"></i> <span data-i18n="s04.igBtn">إنستغرام</span></a>
+                <a href="https://www.facebook.com/filmgamed" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-facebook"></i> <span data-i18n="s04.fbBtn">فيسبوك</span></a>
+                <a href="https://twitter.com/MahmoudMahdy" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-x-twitter"></i> <span data-i18n="s04.xBtn">منصة X</span></a>
               </div>
             </div>
           </div>
@@ -246,671 +235,541 @@
         <article class="presenter-card">
           <div class="presenter-body">
             <div class="presenter-photo-col">
-              <div class="presenter-avatar js-lightbox" data-src="assets/presenters/mohamed-taher-avatar.jpg" data-cap="محمد طاهر — الصورة الرسمية لقناة YouTube (@mohamedtaherreviews)">
-                <img src="assets/presenters/mohamed-taher-avatar.jpg" alt="محمد طاهر — Mohamed Taher">
+              <div class="presenter-avatar js-lightbox" data-src="assets/presenters/mohamed-taher-avatar.jpg" data-cap="Mohamed Taher (@mohamedtaherreviews)">
+                <img src="assets/presenters/mohamed-taher-avatar.jpg" alt="Mohamed Taher">
               </div>
-              <button type="button" class="btn-outline js-lightbox" data-src="assets/presenters/mohamedtaher-channel-ref.jpeg" data-cap="لقطة مرجعية رسمية لقناة Mohamed Taher على يوتيوب (1.55 مليون مشترك · 634 فيديو)">
+              <button type="button" class="btn-outline js-lightbox" data-src="assets/presenters/mohamedtaher-channel-ref.jpeg" data-cap="Mohamed Taher YouTube Channel (@mohamedtaherreviews · 1.55M subscribers)">
                 <i class="fa-solid fa-image"></i>
-                <span>عرض لقطة القناة المرجعية</span>
+                <span data-i18n="s04.refBtn">عرض لقطة القناة المرجعية</span>
               </button>
             </div>
 
             <div>
-              <span class="presenter-option-badge">الخيار المقترح (ب) · غير مؤكد نهائيًا</span>
-              <h3 style="font-family:var(--font-display);font-size:2rem;margin-bottom:4px;">محمد طاهر <span class="latin" style="font-size:1.1rem;color:var(--sepia);font-weight:600;">— Mohamed Taher</span></h3>
-              <div style="font-size:0.9rem;color:var(--antique-gold-light);font-weight:700;margin-bottom:14px;">
-                محمد طاهر — <span class="latin">Mohamed Taher</span> (<span class="latin">@mohamedtaherreviews</span> · 1.55 مليون مشترك · 634 فيديو)
-              </div>
-              <p style="color:var(--warm-ivory-muted);margin-bottom:14px;">
-                صانع محتوى ومراجع أفلام وترفيه يمتلك قاعدة جماهيرية واسعة عبر قناته الرسمية على يوتيوب، ويشتهر بأسلوب حكي خفيف وسريع الإيقاع وقريب من الجمهور الشاب في تناول الأفلام والنجوم والمواقف الفنية.
-              </p>
+              <span class="presenter-option-badge" data-i18n="s04.optB">الخيار المقترح (ب) · غير مؤكد نهائيًا</span>
+              <h3 style="font-family:var(--font-display);font-size:2rem;margin-bottom:4px;" data-i18n="s04.nameB">محمد طاهر — Mohamed Taher</h3>
+              <div style="font-size:0.9rem;color:var(--antique-gold-light);font-weight:700;margin-bottom:14px;" data-i18n="s04.chanB">محمد طاهر — Mohamed Taher (@mohamedtaherreviews · 1.55 مليون مشترك · 634 فيديو)</div>
+              <p style="color:var(--warm-ivory-muted);margin-bottom:14px;" data-i18n="s04.bioB">صانع محتوى ومراجع أفلام وترفيه يمتلك قاعدة جماهيرية واسعة عبر قناته الرسمية على يوتيوب، ويشتهر بأسلوب حكي خفيف وسريع الإيقاع وقريب من الجمهور الشاب في تناول الأفلام والنجوم والمواقف الفنية.</p>
               <div class="archive-card" style="background:rgba(23,21,20,0.6);padding:16px;margin-bottom:16px;">
-                <strong style="color:var(--antique-gold-light);display:block;font-size:0.82rem;margin-bottom:4px;">ملاءمته لمشروع «نوستالجيا زمان»</strong>
-                <p style="font-size:0.88rem;">حضور عفوي وخفة ظل تناسب الطابع الترفيهي والقصص الطريفة والمفاجآت، مع قدرة عالية على جذب الأجيال الجديدة إلى حكايات الزمن الجميل.</p>
+                <strong style="color:var(--antique-gold-light);display:block;font-size:0.82rem;margin-bottom:4px;" data-i18n="s04.fitTitleB">ملاءمته لمشروع «نوستالجيا زمان»</strong>
+                <p style="font-size:0.88rem;" data-i18n="s04.fitB">حضور عفوي وخفة ظل تناسب الطابع الترفيهي والقصص الطريفة والمفاجآت، مع قدرة عالية على جذب الأجيال الجديدة إلى حكايات الزمن الجميل.</p>
               </div>
               <div class="social-row">
-                <a href="https://www.youtube.com/@mohamedtaherreviews" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-youtube"></i> قناة يوتيوب الرسمية</a>
-                <a href="https://www.instagram.com/mhmd_taheer/" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-instagram"></i> إنستغرام</a>
-                <a href="https://www.facebook.com/groups/427887501995919/" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-facebook"></i> مجتمع فيسبوك الرسمي</a>
+                <a href="https://www.youtube.com/@mohamedtaherreviews" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-youtube"></i> <span data-i18n="s04.ytBtn">قناة يوتيوب الرسمية</span></a>
+                <a href="https://www.instagram.com/mhmd_taheer/" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-instagram"></i> <span data-i18n="s04.igBtn">إنستغرام</span></a>
+                <a href="https://www.facebook.com/groups/427887501995919/" target="_blank" rel="noopener noreferrer" class="btn-outline"><i class="fa-brands fa-facebook"></i> <span data-i18n="s04.fbGroupBtn">مجتمع فيسبوك الرسمي</span></a>
               </div>
             </div>
           </div>
         </article>
 
-        <!-- VERIFIABLE COMPARISON TABLE -->
-        <h3 style="font-size:1.2rem;margin:34px 0 14px;color:var(--antique-gold-light);">مقارنة موضوعية بين الخيارين المقترحين</h3>
+        <h3 style="font-size:1.2rem;margin:34px 0 14px;color:var(--antique-gold-light);" data-i18n="s04.compTitle">مقارنة موضوعية بين الخيارين المقترحين</h3>
         <table class="fact-table">
           <thead>
             <tr>
-              <th>وجه المقارنة</th>
-              <th>محمود مهدي (<span class="latin">Film Gamed</span>)</th>
-              <th>محمد طاهر (<span class="latin">Mohamed Taher</span>)</th>
+              <th data-i18n="s04.cH1">وجه المقارنة</th>
+              <th data-i18n="s04.cH2">محمود مهدي (Film Gamed)</th>
+              <th data-i18n="s04.cH3">محمد طاهر (Mohamed Taher)</th>
             </tr>
           </thead>
           <tbody>
-            <tr><th>التخصص الأساسي</th><td>مراجعة وتحليل الأفلام وقوائم وتصنيفات سينمائية</td><td>مراجعة الأفلام والمحتوى الترفيهي المرتبط بالسينما</td></tr>
-            <tr><th>أسلوب التقديم</th><td>تحليلي منظم يجمع بين النقد السينمائي والمعلومة الفنية</td><td>حكي خفيف وسريع الإيقاع بطابع ترفيهي قريب من الشباب</td></tr>
-            <tr><th>القاعدة المتاحة علنًا على يوتيوب</th><td>857 ألف مشترك · 1.1 ألف فيديو (وفق لقطة القناة المرفقة)</td><td>1.55 مليون مشترك · 634 فيديو (وفق لقطة القناة المرفقة)</td></tr>
-            <tr><th>حالة التعاقد</th><td>مقترح للدراسة — غير مؤكد نهائيًا</td><td>مقترح للدراسة — غير مؤكد نهائيًا</td></tr>
+            <tr><th data-i18n="s04.c1k">التخصص الأساسي</th><td data-i18n="s04.c1a">مراجعة وتحليل الأفلام وقوائم وتصنيفات سينمائية</td><td data-i18n="s04.c1b">مراجعة الأفلام والمحتوى الترفيهي المرتبط بالسينما</td></tr>
+            <tr><th data-i18n="s04.c2k">أسلوب التقديم</th><td data-i18n="s04.c2a">تحليلي منظم يجمع بين النقد السينمائي والمعلومة الفنية</td><td data-i18n="s04.c2b">حكي خفيف وسريع الإيقاع بطابع ترفيهي قريب من الشباب</td></tr>
+            <tr><th data-i18n="s04.c3k">القاعدة المتاحة علنًا على يوتيوب</th><td data-i18n="s04.c3a">857 ألف مشترك · 1.1 ألف فيديو (وفق لقطة القناة المرفقة)</td><td data-i18n="s04.c3b">1.55 مليون مشترك · 634 فيديو (وفق لقطة القناة المرفقة)</td></tr>
+            <tr><th data-i18n="s04.c4k">حالة التعاقد</th><td data-i18n="s04.c4a">مقترح للدراسة — غير مؤكد نهائيًا</td><td data-i18n="s04.c4b">مقترح للدراسة — غير مؤكد نهائيًا</td></tr>
           </tbody>
         </table>
 
-        <div class="digital-mockup-grid">
-          <div class="phone-mockup-card">
-            <div class="phone-mockup-media">
-              <img src="assets/archive/tahia-carioca.jpg" alt="نموذج مقطع ريلز مقترح" loading="lazy">
-              <span class="phone-mockup-tag">نموذج مقترح · Reels / Shorts</span>
-            </div>
-            <div class="phone-mockup-body">
-              <h3 style="font-size:0.98rem;margin-bottom:4px;">مقطع قصير: «إطلالة تحية كاريوكا في كان»</h3>
-              <p style="font-size:0.82rem;color:var(--sepia);">صيغة عمودية سريعة (45–60 ثانية) تقتطع لحظة المفاجأة من الحلقة.</p>
-            </div>
-          </div>
-          <div class="phone-mockup-card">
-            <div class="phone-mockup-media">
-              <img src="assets/archive/ismail-yassine.jpg" alt="نموذج بطاقة أرشيفية مقترحة" loading="lazy">
-              <span class="phone-mockup-tag">نموذج مقترح · بطاقة أرشيفية</span>
-            </div>
-            <div class="phone-mockup-body">
-              <h3 style="font-size:0.98rem;margin-bottom:4px;">منشور «من ألبوم الذكريات»</h3>
-              <p style="font-size:0.82rem;color:var(--sepia);">صورة أرشيفية مصحوبة بحكاية قصيرة مهيأة للمشاركة والتفاعل.</p>
-            </div>
-          </div>
-          <div class="phone-mockup-card">
-            <div class="phone-mockup-media">
-              <img src="assets/archive/umm-kulthum.jpg" alt="نموذج تفاعل جمهور مقترح" loading="lazy">
-              <span class="phone-mockup-tag">نموذج مقترح · سؤال تفاعلي</span>
-            </div>
-            <div class="phone-mockup-body">
-              <h3 style="font-size:0.98rem;margin-bottom:4px;">سؤال للجمهور: «ما أكثر حكاية فاجأتك؟»</h3>
-              <p style="font-size:0.82rem;color:var(--sepia);">مساحة تفاعلية تجمع ذكريات الجيلين عبر منصات التلفزيون العربي.</p>
-            </div>
-          </div>
-        </div>
-
         <div class="signature-quote">
-          <p>«مقدمان محتملان... ورؤية واحدة لإعادة اكتشاف حكايات الزمن الجميل.»</p>
+          <p data-i18n="s04.transition">«مقدمان محتملان... ورؤية واحدة لإعادة اكتشاف حكايات الزمن الجميل.»</p>
         </div>
       </div>
     </section>
 
     <div class="film-strip-bar" aria-hidden="true"></div>
 
-    <!-- ======================================================================
-         SECTION 05 — EXECUTIVE SUMMARY
-         ====================================================================== -->
+    <!-- 05 — EXECUTIVE SUMMARY -->
     <section class="nz-section nz-section--charcoal" id="sec-05" data-sec="05" data-title="الملخص التنفيذي" data-nav="concept">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">05</span><span>الملخص التنفيذي</span></div>
-          <h2 class="section-title">وراء كل نجم حكاية، ووراء كل صورة شهيرة تفاصيل قد لا يعرفها الجمهور.</h2>
+          <div class="section-kicker"><span class="section-num-pill">05</span><span data-i18n="s05.kicker">الملخص التنفيذي</span></div>
+          <h2 class="section-title" data-i18n="s05.title">وراء كل نجم حكاية، ووراء كل صورة شهيرة تفاصيل قد لا يعرفها الجمهور.</h2>
         </div>
 
         <div class="split-2">
           <div>
-            <p class="section-lead" style="margin-bottom:16px;">
-              ماذا حدث في كواليس حياة نجوم الزمن الجميل؟ وما المواقف الغريبة والطريفة التي جمعتهم؟ وكيف كانت حياتهم بعيدًا عن الأضواء والكاميرات؟
-            </p>
-            <p style="color:var(--warm-ivory-muted);margin-bottom:16px;">
-              «نوستالجيا زمان» برنامج يأخذ المشاهد في رحلة ممتعة إلى عالم نجوم السينما والغناء والمسرح في مصر والعالم العربي، للكشف عن حكايات إنسانية ومواقف طريفة ومفارقات غير متوقعة من حياتهم الشخصية والفنية.
-            </p>
-            <p style="color:var(--warm-ivory-muted);margin-bottom:16px;">
-              من مواقف عفوية غيّرت مسار يوم كامل، إلى قصص حب وصداقات ومنافسات، ومواقف محرجة، وصولًا إلى حكايات غريبة حدثت خلف كواليس أشهر الأعمال الفنية.
-            </p>
-            <p style="color:var(--warm-ivory-muted);">
-              لا يعيد البرنامج تقديم سير النجوم بالطريقة التقليدية، ولا يكتفي باستعراض إنجازاتهم الفنية، بل يبحث عن الجانب المختلف وغير المعروف من حياتهم، ويقدم التاريخ الفني بروح خفيفة ومعاصرة.
-            </p>
+            <p class="section-lead" style="margin-bottom:16px;" data-i18n="s05.p1">ماذا حدث في كواليس حياة نجوم الزمن الجميل؟ وما المواقف الغريبة والطريفة التي جمعتهم؟ وكيف كانت حياتهم بعيدًا عن الأضواء والكاميرات؟</p>
+            <p style="color:var(--warm-ivory-muted);margin-bottom:16px;" data-i18n="s05.p2">«نوستالجيا زمان» برنامج يأخذ المشاهد في رحلة ممتعة إلى عالم نجوم السينما والغناء والمسرح في مصر والعالم العربي، للكشف عن حكايات إنسانية ومواقف طريفة ومفارقات غير متوقعة من حياتهم الشخصية والفنية.</p>
+            <p style="color:var(--warm-ivory-muted);margin-bottom:16px;" data-i18n="s05.p3">من مواقف عفوية غيّرت مسار يوم كامل، إلى قصص حب وصداقات ومنافسات، ومواقف محرجة، وصولًا إلى حكايات غريبة حدثت خلف كواليس أشهر الأعمال الفنية.</p>
+            <p style="color:var(--warm-ivory-muted);" data-i18n="s05.p4">لا يعيد البرنامج تقديم سير النجوم بالطريقة التقليدية، ولا يكتفي باستعراض إنجازاتهم الفنية، بل يبحث عن الجانب المختلف وغير المعروف من حياتهم، ويقدم التاريخ الفني بروح خفيفة ومعاصرة.</p>
           </div>
 
-          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/abdel-halim.jpg" data-cap="عبد الحليم حافظ — صورة أرشيفية مرجعية من الزمن الجميل" style="aspect-ratio:4/5;max-width:380px;margin:0 auto;">
-            <img src="assets/archive/abdel-halim.jpg" alt="عبد الحليم حافظ — الزمن الجميل" style="object-position:top;">
-            <div class="archival-caption">وجوه الزمن الجميل كما لم تُروَ حكاياتها من قبل</div>
-          </div>
-        </div>
-
-        <div class="digital-mockup-grid">
-          <div class="phone-mockup-card">
-            <div class="phone-mockup-media">
-              <img src="assets/archive/tahia-carioca.jpg" alt="نموذج مقطع ريلز مقترح" loading="lazy">
-              <span class="phone-mockup-tag">نموذج مقترح · Reels / Shorts</span>
-            </div>
-            <div class="phone-mockup-body">
-              <h3 style="font-size:0.98rem;margin-bottom:4px;">مقطع قصير: «إطلالة تحية كاريوكا في كان»</h3>
-              <p style="font-size:0.82rem;color:var(--sepia);">صيغة عمودية سريعة (45–60 ثانية) تقتطع لحظة المفاجأة من الحلقة.</p>
-            </div>
-          </div>
-          <div class="phone-mockup-card">
-            <div class="phone-mockup-media">
-              <img src="assets/archive/ismail-yassine.jpg" alt="نموذج بطاقة أرشيفية مقترحة" loading="lazy">
-              <span class="phone-mockup-tag">نموذج مقترح · بطاقة أرشيفية</span>
-            </div>
-            <div class="phone-mockup-body">
-              <h3 style="font-size:0.98rem;margin-bottom:4px;">منشور «من ألبوم الذكريات»</h3>
-              <p style="font-size:0.82rem;color:var(--sepia);">صورة أرشيفية مصحوبة بحكاية قصيرة مهيأة للمشاركة والتفاعل.</p>
-            </div>
-          </div>
-          <div class="phone-mockup-card">
-            <div class="phone-mockup-media">
-              <img src="assets/archive/umm-kulthum.jpg" alt="نموذج تفاعل جمهور مقترح" loading="lazy">
-              <span class="phone-mockup-tag">نموذج مقترح · سؤال تفاعلي</span>
-            </div>
-            <div class="phone-mockup-body">
-              <h3 style="font-size:0.98rem;margin-bottom:4px;">سؤال للجمهور: «ما أكثر حكاية فاجأتك؟»</h3>
-              <p style="font-size:0.82rem;color:var(--sepia);">مساحة تفاعلية تجمع ذكريات الجيلين عبر منصات التلفزيون العربي.</p>
-            </div>
+          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/abdel-halim.jpg" data-cap="Abdel Halim Hafez — Archival Reference" style="aspect-ratio:4/5;max-width:380px;margin:0 auto;">
+            <img src="assets/archive/abdel-halim.jpg" alt="Abdel Halim Hafez" style="object-position:top;">
+            <div class="archival-caption" data-i18n="s05.imgCap">وجوه الزمن الجميل كما لم تُروَ حكاياتها من قبل</div>
           </div>
         </div>
 
         <div class="signature-quote">
-          <p>«نحن لا نحكي ما يعرفه الجميع عن النجوم.. بل نكشف ما لم يكن يعرفه أحد عنهم.»</p>
+          <p data-i18n="s05.quote">«نحن لا نحكي ما يعرفه الجميع عن النجوم.. بل نكشف ما لم يكن يعرفه أحد عنهم.»</p>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 06 — THE BIG IDEA
-         ====================================================================== -->
+    <!-- 06 — THE BIG IDEA -->
     <section class="nz-section nz-section--brown" id="sec-06" data-sec="06" data-title="الفكرة الرئيسية" data-nav="concept">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">06</span><span>الفكرة الرئيسية</span></div>
-          <h2 class="section-title">الفكرة الرئيسية</h2>
-          <p class="section-lead">لكل نجم صورة راسخة في ذاكرة الجمهور، لكن ماذا لو ابتعدنا قليلًا عن هذه الصورة واكتشفنا الإنسان الذي يقف خلفها؟</p>
+          <div class="section-kicker"><span class="section-num-pill">06</span><span data-i18n="s06.kicker">الفكرة الرئيسية</span></div>
+          <h2 class="section-title" data-i18n="s06.title">الفكرة الرئيسية</h2>
+          <p class="section-lead" data-i18n="s06.lead">لكل نجم صورة راسخة في ذاكرة الجمهور، لكن ماذا لو ابتعدنا قليلًا عن هذه الصورة واكتشفنا الإنسان الذي يقف خلفها؟</p>
         </div>
 
         <div class="grid-4">
-          <div class="archive-card"><div class="card-num">01</div><p>مواقف غير متوقعة في حياتهم الشخصية.</p></div>
-          <div class="archive-card"><div class="card-num">02</div><p>حكايات طريفة من حفلات الزفاف وقصص الحب.</p></div>
-          <div class="archive-card"><div class="card-num">03</div><p>أسرار وكواليس الأفلام والمسرحيات.</p></div>
-          <div class="archive-card"><div class="card-num">04</div><p>مواقف محرجة حدثت أمام الجمهور أو الصحافة.</p></div>
-          <div class="archive-card"><div class="card-num">05</div><p>صداقات وخلافات ومنافسات فنية غير معروفة.</p></div>
-          <div class="archive-card"><div class="card-num">06</div><p>عادات غريبة وطباع شخصية لم تظهر على الشاشة.</p></div>
-          <div class="archive-card"><div class="card-num">07</div><p>مواقف إنسانية تكشف جوانب مختلفة من شخصياتهم.</p></div>
-          <div class="archive-card"><div class="card-num">08</div><p>قرارات ومغامرات غيّرت مسار حياة بعض النجوم.</p></div>
+          <div class="archive-card"><div class="card-num">01</div><p data-i18n="s06.i1">مواقف غير متوقعة في حياتهم الشخصية.</p></div>
+          <div class="archive-card"><div class="card-num">02</div><p data-i18n="s06.i2">حكايات طريفة من حفلات الزفاف وقصص الحب.</p></div>
+          <div class="archive-card"><div class="card-num">03</div><p data-i18n="s06.i3">أسرار وكواليس الأفلام والمسرحيات.</p></div>
+          <div class="archive-card"><div class="card-num">04</div><p data-i18n="s06.i4">مواقف محرجة حدثت أمام الجمهور أو الصحافة.</p></div>
+          <div class="archive-card"><div class="card-num">05</div><p data-i18n="s06.i5">صداقات وخلافات ومنافسات فنية غير معروفة.</p></div>
+          <div class="archive-card"><div class="card-num">06</div><p data-i18n="s06.i6">عادات غريبة وطباع شخصية لم تظهر على الشاشة.</p></div>
+          <div class="archive-card"><div class="card-num">07</div><p data-i18n="s06.i7">مواقف إنسانية تكشف جوانب مختلفة من شخصياتهم.</p></div>
+          <div class="archive-card"><div class="card-num">08</div><p data-i18n="s06.i8">قرارات ومغامرات غيّرت مسار حياة بعض النجوم.</p></div>
         </div>
 
-        <div class="archive-notice" style="text-align:center;font-weight:700;color:var(--antique-gold-light);">
-          كل حكاية تمثل مدخلًا لاكتشاف جانب جديد من تاريخ الفن ونجومه.
-        </div>
+        <div class="archive-notice" style="text-align:center;font-weight:700;color:var(--antique-gold-light);" data-i18n="s06.note">كل حكاية تمثل مدخلًا لاكتشاف جانب جديد من تاريخ الفن ونجومه.</div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 07 — WHY NOSTALGIA ZAMAN?
-         ====================================================================== -->
+    <!-- 07 — WHY NOSTALGIA ZAMAN? -->
     <section class="nz-section nz-section--charcoal" id="sec-07" data-sec="07" data-title="لماذا نوستالجيا زمان؟" data-nav="concept">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">07</span><span>أهمية المشروع</span></div>
-          <h2 class="section-title">لماذا نوستالجيا زمان؟</h2>
-          <p class="section-lead">هناك اهتمام متجدد لدى الأجيال الجديدة بنجوم الزمن الجميل، ليس فقط من خلال مشاهدة أفلامهم وأعمالهم، ولكن أيضًا من خلال اكتشاف تفاصيل حياتهم وشخصياتهم وقصصهم.</p>
+          <div class="section-kicker"><span class="section-num-pill">07</span><span data-i18n="s07.kicker">أهمية المشروع</span></div>
+          <h2 class="section-title" data-i18n="s07.title">لماذا نوستالجيا زمان؟</h2>
+          <p class="section-lead" data-i18n="s07.lead">هناك اهتمام متجدد لدى الأجيال الجديدة بنجوم الزمن الجميل، ليس فقط من خلال مشاهدة أفلامهم وأعمالهم، ولكن أيضًا من خلال اكتشاف تفاصيل حياتهم وشخصياتهم وقصصهم.</p>
         </div>
 
         <div class="grid-2" style="margin-bottom:24px;">
           <div class="archive-card" style="border-top:3px solid var(--antique-gold);">
-            <div class="card-num">الجيل الأول</div>
-            <h3>ذاكرة المعاصرة والحنين</h3>
-            <p>الجمهور الذي عاصر هؤلاء النجوم، ويحتفظ بذكرياتهم وأعمالهم الفنية.</p>
+            <div class="card-num" data-i18n="s07.g1k">الجيل الأول</div>
+            <h3 data-i18n="s07.g1t">ذاكرة المعاصرة والحنين</h3>
+            <p data-i18n="s07.g1d">الجمهور الذي عاصر هؤلاء النجوم، ويحتفظ بذكرياتهم وأعمالهم الفنية.</p>
           </div>
           <div class="archive-card" style="border-top:3px solid var(--burgundy-light);">
-            <div class="card-num">الجيل الثاني</div>
-            <h3>فضول الاكتشاف المعاصر</h3>
-            <p>الأجيال الجديدة التي تكتشف تاريخ الفن من خلال الحكايات والمواقف غير التقليدية.</p>
+            <div class="card-num" data-i18n="s07.g2k">الجيل الثاني</div>
+            <h3 data-i18n="s07.g2t">فضول الاكتشاف المعاصر</h3>
+            <p data-i18n="s07.g2d">الأجيال الجديدة التي تكتشف تاريخ الفن من خلال الحكايات والمواقف غير التقليدية.</p>
           </div>
         </div>
 
         <div class="archive-card">
-          <p style="margin-bottom:12px;">ويأتي تميز الفكرة من قدرتها على تقديم التراث الفني في صورة محتوى ترفيهي سهل المتابعة، بعيدًا عن الطرح الوثائقي التقليدي أو السرد التاريخي المباشر.</p>
-          <p>كما يتمتع البرنامج بقابلية كبيرة للانتشار الرقمي، من خلال الحكايات القصيرة والمفاجآت واللحظات الطريفة التي يمكن اقتطاعها من كل حلقة وإعادة تقديمها عبر منصات التواصل الاجتماعي.</p>
+          <p style="margin-bottom:12px;" data-i18n="s07.diff1">ويأتي تميز الفكرة من قدرتها على تقديم التراث الفني في صورة محتوى ترفيهي سهل المتابعة، بعيدًا عن الطرح الوثائقي التقليدي أو السرد التاريخي المباشر.</p>
+          <p data-i18n="s07.diff2">كما يتمتع البرنامج بقابلية كبيرة للانتشار الرقمي، من خلال الحكايات القصيرة والمفاجآت واللحظات الطريفة التي يمكن اقتطاعها من كل حلقة وإعادة تقديمها عبر منصات التواصل الاجتماعي.</p>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 08 — EDITORIAL & DRAMATIC TREATMENT
-         ====================================================================== -->
+    <!-- 08 — EDITORIAL & DRAMATIC TREATMENT -->
     <section class="nz-section nz-section--brown" id="sec-08" data-sec="08" data-title="المعالجة التحريرية والدرامية" data-nav="concept">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">08</span><span>المنهج التحريري</span></div>
-          <h2 class="section-title">المعالجة التحريرية والدرامية</h2>
-          <p class="section-lead">لا يعتمد البرنامج على سرد المعلومات بشكل تقليدي، بل يتعامل مع كل حكاية باعتبارها قصة قصيرة لها بداية وتصاعد ومفاجأة ونهاية.</p>
+          <div class="section-kicker"><span class="section-num-pill">08</span><span data-i18n="s08.kicker">المنهج التحريري</span></div>
+          <h2 class="section-title" data-i18n="s08.title">المعالجة التحريرية والدرامية</h2>
+          <p class="section-lead" data-i18n="s08.lead">لا يعتمد البرنامج على سرد المعلومات بشكل تقليدي، بل يتعامل مع كل حكاية باعتبارها قصة قصيرة لها بداية وتصاعد ومفاجأة ونهاية.</p>
         </div>
 
         <div class="grid-3">
           <div class="archive-card" style="border-top:3px solid var(--antique-gold);">
             <div class="card-num">01</div>
-            <h3>الدهشة</h3>
-            <p>اكتشاف مواقف وتفاصيل غير متوقعة عن نجوم يعرفهم الجمهور جيدًا.</p>
+            <h3 data-i18n="s08.e1t">الدهشة</h3>
+            <p data-i18n="s08.e1d">اكتشاف مواقف وتفاصيل غير متوقعة عن نجوم يعرفهم الجمهور جيدًا.</p>
           </div>
           <div class="archive-card" style="border-top:3px solid var(--burgundy-light);">
             <div class="card-num">02</div>
-            <h3>الترفيه</h3>
-            <p>تقديم الحكايات والمفارقات الإنسانية بروح خفيفة، مع الحفاظ على احترام الشخصيات وتاريخها.</p>
+            <h3 data-i18n="s08.e2t">الترفيه</h3>
+            <p data-i18n="s08.e2d">تقديم الحكايات والمفارقات الإنسانية بروح خفيفة، مع الحفاظ على احترام الشخصيات وتاريخها.</p>
           </div>
           <div class="archive-card" style="border-top:3px solid var(--sepia);">
             <div class="card-num">03</div>
-            <h3>المعرفة</h3>
-            <p>ربط الحكايات بالسياق الفني والاجتماعي والثقافي للفترة الزمنية التي حدثت فيها.</p>
+            <h3 data-i18n="s08.e3t">المعرفة</h3>
+            <p data-i18n="s08.e3d">ربط الحكايات بالسياق الفني والاجتماعي والثقافي للفترة الزمنية التي حدثت فيها.</p>
           </div>
         </div>
 
-        <div class="archive-notice">
-          يحرص البرنامج على تقديم المعلومات بأسلوب بسيط وسلس، مع تجنب المبالغة أو تحويل الحكايات إلى شائعات أو أحكام شخصية.
-        </div>
+        <div class="archive-notice" data-i18n="s08.note">يحرص البرنامج على تقديم المعلومات بأسلوب بسيط وسلس، مع تجنب المبالغة أو تحويل الحكايات إلى شائعات أو أحكام شخصية.</div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 09 — PROGRAM FORMAT
-         ====================================================================== -->
+    <!-- 09 — PROGRAM FORMAT -->
     <section class="nz-section nz-section--charcoal" id="sec-09" data-sec="09" data-title="شكل البرنامج" data-nav="format">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">09</span><span>شكل البرنامج</span></div>
-          <h2 class="section-title">شكل البرنامج وبناء الحلقة</h2>
-          <p class="section-lead">برنامج ترفيهي ثقافي يعتمد على الحكي السريع والجذاب، ويجمع بين حضور المقدم والمواد الأرشيفية والصور والمقاطع المرئية المتاحة. يتولى المقدم قيادة الحكايات بأسلوب عفوي وخفيف، ويتفاعل مع الأحداث وكأنه يكتشفها مع المشاهد.</p>
+          <div class="section-kicker"><span class="section-num-pill">09</span><span data-i18n="s09.kicker">شكل البرنامج</span></div>
+          <h2 class="section-title" data-i18n="s09.title">شكل البرنامج وبناء الحلقة</h2>
+          <p class="section-lead" data-i18n="s09.lead">برنامج ترفيهي ثقافي يعتمد على الحكي السريع والجذاب، ويجمع بين حضور المقدم والمواد الأرشيفية والصور والمقاطع المرئية المتاحة. يتولى المقدم قيادة الحكايات بأسلوب عفوي وخفيف، ويتفاعل مع الأحداث وكأنه يكتشفها مع المشاهد.</p>
         </div>
 
         <div class="grid-4" style="margin-bottom:28px;">
-          <div class="archive-card"><h3>ظهور المقدم</h3><p>حضور مباشر وعفوي أمام الكاميرا يقود الإيقاع والحكي.</p></div>
-          <div class="archive-card"><h3>التعليق الصوتي</h3><p>ربط سلس بين المشاهد والحكايات مع الحفاظ على التشويق.</p></div>
-          <div class="archive-card"><h3>الصور والأرشيف</h3><p>استعراض الصور النادرة والمقاطع الأرشيفية المتاحة والمرخصة.</p></div>
-          <div class="archive-card"><h3>الجرافيك التوضيحي</h3><p>بطاقات تواريخ وأسماء وعناصر بصرية توضّح السياق.</p></div>
+          <div class="archive-card"><h3 data-i18n="s09.v1t">ظهور المقدم</h3><p data-i18n="s09.v1d">حضور مباشر وعفوي أمام الكاميرا يقود الإيقاع والحكي.</p></div>
+          <div class="archive-card"><h3 data-i18n="s09.v2t">التعليق الصوتي</h3><p data-i18n="s09.v2d">ربط سلس بين المشاهد والحكايات مع الحفاظ على التشويق.</p></div>
+          <div class="archive-card"><h3 data-i18n="s09.v3t">الصور والأرشيف</h3><p data-i18n="s09.v3d">استعراض الصور النادرة والمقاطع الأرشيفية المتاحة والمرخصة.</p></div>
+          <div class="archive-card"><h3 data-i18n="s09.v4t">الجرافيك التوضيحي</h3><p data-i18n="s09.v4d">بطاقات تواريخ وأسماء وعناصر بصرية توضّح السياق.</p></div>
         </div>
 
         <div class="grid-3">
-          <div class="archive-card"><div class="card-num">01</div><p>افتتاحية مشوقة تبدأ بحكاية أو مفاجأة غير متوقعة.</p></div>
-          <div class="archive-card"><div class="card-num">02</div><p>تقديم النجم أو الشخصية المرتبطة بموضوع الحلقة.</p></div>
-          <div class="archive-card"><div class="card-num">03</div><p>استعراض تفاصيل القصة وسياقها التاريخي والفني.</p></div>
-          <div class="archive-card"><div class="card-num">04</div><p>عرض الصور والمقاطع الأرشيفية المرتبطة بالحكاية.</p></div>
-          <div class="archive-card"><div class="card-num">05</div><p>الانتقال بين حكايات رئيسية وفرعية مترابطة.</p></div>
-          <div class="archive-card"><div class="card-num">06</div><p>نهاية خفيفة تحمل معلومة أو مفاجأة جديدة.</p></div>
+          <div class="archive-card"><div class="card-num">01</div><p data-i18n="s09.f1">افتتاحية مشوقة تبدأ بحكاية أو مفاجأة غير متوقعة.</p></div>
+          <div class="archive-card"><div class="card-num">02</div><p data-i18n="s09.f2">تقديم النجم أو الشخصية المرتبطة بموضوع الحلقة.</p></div>
+          <div class="archive-card"><div class="card-num">03</div><p data-i18n="s09.f3">استعراض تفاصيل القصة وسياقها التاريخي والفني.</p></div>
+          <div class="archive-card"><div class="card-num">04</div><p data-i18n="s09.f4">عرض الصور والمقاطع الأرشيفية المرتبطة بالحكاية.</p></div>
+          <div class="archive-card"><div class="card-num">05</div><p data-i18n="s09.f5">الانتقال بين حكايات رئيسية وفرعية مترابطة.</p></div>
+          <div class="archive-card"><div class="card-num">06</div><p data-i18n="s09.f6">نهاية خفيفة تحمل معلومة أو مفاجأة جديدة.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 10 — THE THREE RECURRING SEGMENTS
-         ====================================================================== -->
+    <!-- 10 — THE THREE RECURRING SEGMENTS -->
     <section class="nz-section nz-section--burgundy" id="sec-10" data-sec="10" data-title="الفقرات الثابتة" data-nav="segments">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">10</span><span>الهوية المتكررة في كل حلقة</span></div>
-          <h2 class="section-title">الفقرات الثابتة الثلاث</h2>
+          <div class="section-kicker"><span class="section-num-pill">10</span><span data-i18n="s10.kicker">الهوية المتكررة في كل حلقة</span></div>
+          <h2 class="section-title" data-i18n="s10.title">الفقرات الثابتة الثلاث</h2>
         </div>
 
         <div class="grid-3">
           <div class="archive-card" style="border-top:4px solid var(--antique-gold);">
             <div style="font-size:1.8rem;color:var(--antique-gold-light);margin-bottom:12px;"><i class="fa-solid fa-book-open"></i></div>
-            <div class="card-num">الفقرة الأولى</div>
-            <h3>من ألبوم الذكريات</h3>
-            <p style="margin-bottom:10px;">تبدأ الفقرة بصورة قديمة لنجم أو نجمة من نجوم الزمن الجميل، ويكشف المقدم القصة أو الموقف المرتبط بهذه الصورة.</p>
-            <p style="font-size:0.86rem;color:var(--sepia);">قد تكون الصورة من مناسبة اجتماعية، أو كواليس فيلم، أو لقاء قديم، أو حدث فني.</p>
+            <div class="card-num" data-i18n="s10.seg1k">الفقرة الأولى</div>
+            <h3 data-i18n="s10.seg1t">من ألبوم الذكريات</h3>
+            <p style="margin-bottom:10px;" data-i18n="s10.seg1a">تبدأ الفقرة بصورة قديمة لنجم أو نجمة من نجوم الزمن الجميل، ويكشف المقدم القصة أو الموقف المرتبط بهذه الصورة.</p>
+            <p style="font-size:0.86rem;color:var(--sepia);" data-i18n="s10.seg1b">قد تكون الصورة من مناسبة اجتماعية، أو كواليس فيلم، أو لقاء قديم، أو حدث فني.</p>
           </div>
 
           <div class="archive-card" style="border-top:4px solid var(--burgundy-light);">
             <div style="font-size:1.8rem;color:var(--antique-gold-light);margin-bottom:12px;"><i class="fa-solid fa-circle-question"></i></div>
-            <div class="card-num">الفقرة الثانية</div>
-            <h3>إيه اللي حصل؟</h3>
-            <p style="margin-bottom:10px;">فقرة تعتمد على تقديم موقف غريب أو طريف حدث لأحد النجوم، مع ترك مساحة للتشويق قبل الكشف عن تفاصيل الحكاية.</p>
-            <p style="font-size:0.86rem;color:var(--sepia);">يبدأ المقدم بعرض الموقف بصورة مشوقة، ثم يكشف ما حدث بالفعل وكيف انتهت القصة.</p>
+            <div class="card-num" data-i18n="s10.seg2k">الفقرة الثانية</div>
+            <h3 data-i18n="s10.seg2t">إيه اللي حصل؟</h3>
+            <p style="margin-bottom:10px;" data-i18n="s10.seg2a">فقرة تعتمد على تقديم موقف غريب أو طريف حدث لأحد النجوم، مع ترك مساحة للتشويق قبل الكشف عن تفاصيل الحكاية.</p>
+            <p style="font-size:0.86rem;color:var(--sepia);" data-i18n="s10.seg2b">يبدأ المقدم بعرض الموقف بصورة مشوقة، ثم يكشف ما حدث بالفعل وكيف انتهت القصة.</p>
           </div>
 
           <div class="archive-card" style="border-top:4px solid var(--sepia);">
             <div style="font-size:1.8rem;color:var(--antique-gold-light);margin-bottom:12px;"><i class="fa-solid fa-bolt"></i></div>
-            <div class="card-num">الفقرة الثالثة</div>
-            <h3>معلومة على الماشي</h3>
-            <p style="margin-bottom:10px;">معلومة قصيرة ومفاجئة عن نجم أو فيلم أو أغنية أو حدث فني من الزمن الجميل.</p>
-            <p style="font-size:0.86rem;color:var(--sepia);">فقرة سريعة تضيف قيمة معرفية وتمنح الحلقة إيقاعًا متجددًا.</p>
+            <div class="card-num" data-i18n="s10.seg3k">الفقرة الثالثة</div>
+            <h3 data-i18n="s10.seg3t">معلومة على الماشي</h3>
+            <p style="margin-bottom:10px;" data-i18n="s10.seg3a">معلومة قصيرة ومفاجئة عن نجم أو فيلم أو أغنية أو حدث فني من الزمن الجميل.</p>
+            <p style="font-size:0.86rem;color:var(--sepia);" data-i18n="s10.seg3b">فقرة سريعة تضيف قيمة معرفية وتمنح الحلقة إيقاعًا متجددًا.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 11 — EXAMPLES OF STORIES
-         ====================================================================== -->
+    <!-- 11 — EXAMPLES OF STORIES -->
     <section class="nz-section nz-section--charcoal" id="sec-11" data-sec="11" data-title="حكايات من عالم النجوم" data-nav="stories">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">11</span><span>أمثلة أولية للمعالجة</span></div>
-          <h2 class="section-title">حكايات من عالم النجوم</h2>
+          <div class="section-kicker"><span class="section-num-pill">11</span><span data-i18n="s11.kicker">أمثلة أولية للمعالجة</span></div>
+          <h2 class="section-title" data-i18n="s11.title">حكايات من عالم النجوم</h2>
         </div>
 
         <div class="grid-3" id="storiesGrid"></div>
 
-        <div class="archive-notice">
-          <i class="fa-solid fa-circle-info" style="color:var(--antique-gold-light);margin-inline-end:8px;"></i>
-          <strong>تنويه بحثي:</strong> هذه الموضوعات أمثلة أولية للمعالجة، ويمكن تطويرها وفق نتائج البحث والتحقق من المصادر المتاحة.
-        </div>
+        <div class="archive-notice" data-i18n="s11.warn">تنويه بحثي: هذه الموضوعات أمثلة أولية للمعالجة، ويمكن تطويرها وفق نتائج البحث والتحقق من المصادر المتاحة.</div>
       </div>
     </section>
 
     <div class="film-strip-bar" aria-hidden="true"></div>
 
-    <!-- ======================================================================
-         SECTION 12 — SEASON ONE OVERVIEW (10 EPISODES)
-         ====================================================================== -->
+    <!-- 12 — SEASON ONE OVERVIEW (10 EPISODES) -->
     <section class="nz-section nz-section--brown" id="sec-12" data-sec="12" data-title="خريطة الموسم الأول" data-nav="season">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">12</span><span>الموسم الأول · 10 حلقات · 30 دقيقة لكل حلقة</span></div>
-          <h2 class="section-title">خريطة الموسم الأول</h2>
-          <p class="section-lead">اضغط على أي حلقة لاستعراض التفاصيل الكاملة لموضوعها ومعالجتها المقترحة.</p>
+          <div class="section-kicker"><span class="section-num-pill">12</span><span data-i18n="s12.kicker">الموسم الأول · 10 حلقات · 30 دقيقة لكل حلقة</span></div>
+          <h2 class="section-title" data-i18n="s12.title">خريطة الموسم الأول</h2>
+          <p class="section-lead" data-i18n="s12.lead">اضغط على أي حلقة لاستعراض التفاصيل الكاملة لموضوعها ومعالجتها المقترحة.</p>
         </div>
 
         <div class="grid-2" id="seasonEpisodesGrid"></div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 13 — DETAILED PILOT EPISODE
-         ====================================================================== -->
+    <!-- 13 — DETAILED PILOT EPISODE -->
     <section class="nz-section nz-section--charcoal" id="sec-13" data-sec="13" data-title="الحلقة التجريبية" data-nav="pilot">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">13</span><span>نموذج الحلقة التجريبية (Pilot Episode)</span></div>
-          <h2 class="section-title">بليغ حمدي ووردة.. حكايات الحب والموسيقى</h2>
-          <p class="section-lead">تقدم الحلقة نموذجًا واضحًا لأسلوب البرنامج، من خلال تناول العلاقة الإنسانية والفنية التي جمعت الموسيقار بليغ حمدي بالمطربة وردة الجزائرية.</p>
+          <div class="section-kicker"><span class="section-num-pill">13</span><span data-i18n="s13.kicker">نموذج الحلقة التجريبية (Pilot Episode)</span></div>
+          <h2 class="section-title" data-i18n="s13.title">بليغ حمدي ووردة.. حكايات الحب والموسيقى</h2>
+          <p class="section-lead" data-i18n="s13.lead">تقدم الحلقة نموذجًا واضحًا لأسلوب البرنامج، من خلال تناول العلاقة الإنسانية والفنية التي جمعت الموسيقار بليغ حمدي بالمطربة وردة الجزائرية.</p>
         </div>
 
         <div class="grid-3" style="margin-bottom:26px;">
-          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/baligh-hamdi.jpg" data-cap="الموسيقار بليغ حمدي — صورة مرجعية" style="aspect-ratio:4/3;">
-            <img src="assets/archive/baligh-hamdi.jpg" alt="الموسيقار بليغ حمدي" style="object-position:top;">
-            <div class="archival-caption">الموسيقار بليغ حمدي</div>
+          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/baligh-hamdi.jpg" data-cap="Baligh Hamdi" style="aspect-ratio:4/3;">
+            <img src="assets/archive/baligh-hamdi.jpg" alt="Baligh Hamdi" style="object-position:top;">
+            <div class="archival-caption" data-i18n="s13.c1">الموسيقار بليغ حمدي</div>
           </div>
-          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/warda.jpg" data-cap="المطربة وردة الجزائرية — صورة مرجعية" style="aspect-ratio:4/3;">
-            <img src="assets/archive/warda.jpg" alt="المطربة وردة الجزائرية" style="object-position:top;">
-            <div class="archival-caption">المطربة وردة الجزائرية</div>
+          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/warda.jpg" data-cap="Warda Al-Jazairia" style="aspect-ratio:4/3;">
+            <img src="assets/archive/warda.jpg" alt="Warda Al-Jazairia" style="object-position:top;">
+            <div class="archival-caption" data-i18n="s13.c2">المطربة وردة الجزائرية</div>
           </div>
-          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/editorial/vinyl-record.jpg" data-cap="مرجع بصري لأجواء الموسيقى والأسطوانات الكلاسيكية" style="aspect-ratio:4/3;">
-            <img src="assets/archive/editorial/vinyl-record.jpg" alt="أسطوانة موسيقية كلاسيكية">
-            <div class="archival-caption">أجواء الموسيقى والأسطوانات الكلاسيكية (مرجع بصري)</div>
+          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/editorial/vinyl-record.jpg" data-cap="Classic Vinyl & Musical Atmosphere" style="aspect-ratio:4/3;">
+            <img src="assets/archive/editorial/vinyl-record.jpg" alt="Classic Vinyl Record">
+            <div class="archival-caption" data-i18n="s13.c3">أجواء الموسيقى والأسطوانات الكلاسيكية (مرجع بصري)</div>
           </div>
         </div>
 
         <div class="signature-quote" style="margin-top:0;">
-          <div class="card-num">الافتتاحية</div>
-          <p>«كيف اجتمع اثنان من أهم رموز الموسيقى العربية في قصة حب تحولت إلى واحدة من أشهر العلاقات الفنية؟»</p>
+          <div class="card-num" data-i18n="s13.openK">الافتتاحية</div>
+          <p data-i18n="s13.openQ">«كيف اجتمع اثنان من أهم رموز الموسيقى العربية في قصة حب تحولت إلى واحدة من أشهر العلاقات الفنية؟»</p>
         </div>
 
         <div class="grid-4">
-          <div class="archive-card"><div class="card-num">الجزء 01</div><h3>البداية</h3><p>التعريف ببليغ حمدي ووردة، وكيف بدأت العلاقة بينهما، والسياق الفني الذي جمعهما.</p></div>
-          <div class="archive-card"><div class="card-num">الجزء 02</div><h3>الحكاية الرئيسية</h3><p>استعراض قصة الحب والزواج والمواقف الطريفة والإنسانية المرتبطة بحياتهما، وفق الروايات الموثقة.</p></div>
-          <div class="archive-card"><div class="card-num">الجزء 03</div><h3>الموسيقى خلف الحكاية</h3><p>التوقف عند أهم المحطات الفنية التي جمعتهما، والأعمال الموسيقية التي ارتبطت بتلك المرحلة.</p></div>
-          <div class="archive-card"><div class="card-num">الجزء 04</div><h3>حكايات من الوسط الفني</h3><p>مواقف وشهادات منشورة مرتبطة بعلاقتهما بزملائهما وأصدقائهما من نجوم الفن.</p></div>
+          <div class="archive-card"><div class="card-num" data-i18n="s13.p1k">الجزء 01</div><h3 data-i18n="s13.p1t">البداية</h3><p data-i18n="s13.p1d">التعريف ببليغ حمدي ووردة، وكيف بدأت العلاقة بينهما، والسياق الفني الذي جمعهما.</p></div>
+          <div class="archive-card"><div class="card-num" data-i18n="s13.p2k">الجزء 02</div><h3 data-i18n="s13.p2t">الحكاية الرئيسية</h3><p data-i18n="s13.p2d">استعراض قصة الحب والزواج والمواقف الطريفة والإنسانية المرتبطة بحياتهما، وفق الروايات الموثقة.</p></div>
+          <div class="archive-card"><div class="card-num" data-i18n="s13.p3k">الجزء 03</div><h3 data-i18n="s13.p3t">الموسيقى خلف الحكاية</h3><p data-i18n="s13.p3d">التوقف عند أهم المحطات الفنية التي جمعتهما، والأعمال الموسيقية التي ارتبطت بتلك المرحلة.</p></div>
+          <div class="archive-card"><div class="card-num" data-i18n="s13.p4k">الجزء 04</div><h3 data-i18n="s13.p4t">حكايات من الوسط الفني</h3><p data-i18n="s13.p4d">مواقف وشهادات منشورة مرتبطة بعلاقتهما بزملائهما وأصدقائهما من نجوم الفن.</p></div>
         </div>
 
         <div class="archive-card" style="margin-top:18px;">
-          <div class="card-num">الختام</div>
-          <p>يختتم المقدم الحلقة بمعلومة أو حكاية إضافية تعيد المشاهد إلى الجانب الإنساني من حياة الثنائي.</p>
+          <div class="card-num" data-i18n="s13.endK">الختام</div>
+          <p data-i18n="s13.endD">يختتم المقدم الحلقة بمعلومة أو حكاية إضافية تعيد المشاهد إلى الجانب الإنساني من حياة الثنائي.</p>
         </div>
 
-        <div class="archive-notice">
-          <strong>ملاحظة إنتاجية:</strong> هذا النموذج يوضح أسلوب المعالجة المقترح، على أن تخضع جميع الروايات والتفاصيل للمراجعة والتوثيق قبل الإنتاج.
-        </div>
+        <div class="archive-notice" data-i18n="s13.note">ملاحظة إنتاجية: هذا النموذج يوضح أسلوب المعالجة المقترح، على أن تخضع جميع الروايات والتفاصيل للمراجعة والتوثيق قبل الإنتاج.</div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 14 — THE 30-MINUTE EPISODE STRUCTURE
-         ====================================================================== -->
+    <!-- 14 — 30-MINUTE EPISODE STRUCTURE -->
     <section class="nz-section nz-section--brown" id="sec-14" data-sec="14" data-title="الهيكل الزمني (30 دقيقة)" data-nav="pilot">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">14</span><span>الهيكل الزمني للحلقة</span></div>
-          <h2 class="section-title">توزيع زمن الحلقة — إجمالي 30 دقيقة</h2>
+          <div class="section-kicker"><span class="section-num-pill">14</span><span data-i18n="s14.kicker">الهيكل الزمني للحلقة</span></div>
+          <h2 class="section-title" data-i18n="s14.title">توزيع زمن الحلقة — إجمالي 30 دقيقة</h2>
         </div>
 
-        <div class="timeline-bar" id="timelineBar30" aria-label="التوزيع النسبي لزمن الحلقة 30 دقيقة"></div>
+        <div class="timeline-bar" id="timelineBar30" aria-label="30-Minute Timeline"></div>
         <div class="grid-3" id="timelineCards30"></div>
 
-        <div class="archive-notice" style="text-align:center;font-weight:700;color:var(--antique-gold-light);">
-          إجمالي مدة الحلقة: 3 + 5 + 10 + 7 + 5 = 30 دقيقة بالضبط.
-        </div>
+        <div class="archive-notice" style="text-align:center;font-weight:700;color:var(--antique-gold-light);" data-i18n="s14.total">إجمالي مدة الحلقة: 3 + 5 + 10 + 7 + 5 = 30 دقيقة بالضبط.</div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 15 — VISUAL IDENTITY
-         ====================================================================== -->
+    <!-- 15 — VISUAL IDENTITY -->
     <section class="nz-section nz-section--charcoal" id="sec-15" data-sec="15" data-title="الهوية البصرية" data-nav="visual">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">15</span><span>الهوية البصرية والمعالجة الفنية</span></div>
-          <h2 class="section-title">الهوية البصرية والمعالجة الفنية</h2>
-          <p class="section-lead">تعتمد الهوية البصرية للبرنامج على استعادة أجواء الزمن الجميل بروح عصرية، بحيث يشعر المشاهد بأنه يفتح ألبومًا قديمًا للذكريات، لكنه يشاهد معالجة تلفزيونية حديثة.</p>
+          <div class="section-kicker"><span class="section-num-pill">15</span><span data-i18n="s15.kicker">الهوية البصرية والمعالجة الفنية</span></div>
+          <h2 class="section-title" data-i18n="s15.title">الهوية البصرية والمعالجة الفنية</h2>
+          <p class="section-lead" data-i18n="s15.lead">تعتمد الهوية البصرية للبرنامج على استعادة أجواء الزمن الجميل بروح عصرية، بحيث يشعر المشاهد بأنه يفتح ألبومًا قديمًا للذكريات، لكنه يشاهد معالجة تلفزيونية حديثة.</p>
         </div>
 
         <div class="moodboard-strip">
-          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/film-reel.jpg" data-cap="مرجع بصري: انتقالات شرائط السينما الكلاسيكية" style="aspect-ratio:16/10;">
-            <img src="assets/archive/film-reel.jpg" alt="شريط سينمائي كلاسيكي" loading="lazy">
-            <div class="archival-caption">انتقالات شرائط السينما (مرجع بصري)</div>
+          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/film-reel.jpg" data-cap="35mm Film Strip Reference" style="aspect-ratio:16/10;">
+            <img src="assets/archive/film-reel.jpg" alt="35mm Film Reel" loading="lazy">
+            <div class="archival-caption" data-i18n="s15.m1">انتقالات شرائط السينما (مرجع بصري)</div>
           </div>
-          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/editorial/vintage-projector.jpg" data-cap="مرجع بصري: أجواء العرض الكلاسيكي والإضاءة الدافئة" style="aspect-ratio:16/10;">
-            <img src="assets/archive/editorial/vintage-projector.jpg" alt="جهاز عرض سينمائي كلاسيكي" loading="lazy">
-            <div class="archival-caption">أجواء الزمن الجميل والإضاءة الدافئة (مرجع بصري)</div>
+          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/editorial/vintage-projector.jpg" data-cap="Classic Cinema Projection Reference" style="aspect-ratio:16/10;">
+            <img src="assets/archive/editorial/vintage-projector.jpg" alt="Vintage Projector" loading="lazy">
+            <div class="archival-caption" data-i18n="s15.m2">أجواء الزمن الجميل والإضاءة الدافئة (مرجع بصري)</div>
           </div>
-          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/editorial/tv-studio.jpg" data-cap="مرجع بصري: استوديو التصوير والشاشات الأرشيفية" style="aspect-ratio:16/10;">
-            <img src="assets/archive/editorial/tv-studio.jpg" alt="استوديو تصوير تلفزيوني" loading="lazy">
-            <div class="archival-caption">استوديو التصوير والعرض الأرشيفي (مرجع بصري)</div>
+          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/editorial/tv-studio.jpg" data-cap="Broadcast Studio Reference" style="aspect-ratio:16/10;">
+            <img src="assets/archive/editorial/tv-studio.jpg" alt="TV Studio" loading="lazy">
+            <div class="archival-caption" data-i18n="s15.m3">استوديو التصوير والعرض الأرشيفي (مرجع بصري)</div>
           </div>
         </div>
 
         <div class="grid-3" style="margin-bottom:24px;">
-          <div class="archive-card"><h3>المعالجة البصرية</h3><p>استخدام صور النجوم الأصلية والملصقات السينمائية القديمة، وتوظيف مقتطفات أرشيفية مرخصة، ومؤثرات تحاكي ألبومات الصور وشرائط السينما.</p></div>
-          <div class="archive-card"><h3>الجرافيك والانتقالات</h3><p>تصميم جرافيك خاص لعرض التواريخ والأسماء والمعلومات، مع انتقالات مستوحاة من الأفلام الكلاسيكية والمزج بين المقدم والتعليق الصوتي والأرشيف.</p></div>
-          <div class="archive-card"><h3>الموسيقى والهوية الصوتية</h3><p>موسيقى أصلية أو مرخصة مستوحاة من أجواء السينما المصرية الكلاسيكية، مع مؤثرات صوتية خفيفة وهوية صوتية مميزة يسهل التعرف عليها.</p></div>
+          <div class="archive-card"><h3 data-i18n="s15.c1t">المعالجة البصرية</h3><p data-i18n="s15.c1d">استخدام صور النجوم الأصلية والملصقات السينمائية القديمة، وتوظيف مقتطفات أرشيفية مرخصة، ومؤثرات تحاكي ألبومات الصور وشرائط السينما.</p></div>
+          <div class="archive-card"><h3 data-i18n="s15.c2t">الجرافيك والانتقالات</h3><p data-i18n="s15.c2d">تصميم جرافيك خاص لعرض التواريخ والأسماء والمعلومات، مع انتقالات مستوحاة من الأفلام الكلاسيكية والمزج بين المقدم والتعليق الصوتي والأرشيف.</p></div>
+          <div class="archive-card"><h3 data-i18n="s15.c3t">الموسيقى والهوية الصوتية</h3><p data-i18n="s15.c3d">موسيقى أصلية أو مرخصة مستوحاة من أجواء السينما المصرية الكلاسيكية، مع مؤثرات صوتية خفيفة وهوية صوتية مميزة يسهل التعرف عليها.</p></div>
         </div>
 
         <div class="color-swatches">
-          <div class="swatch"><span class="swatch-dot" style="background:#B08A45;"></span><span>الذهبي العتيق</span></div>
-          <div class="swatch"><span class="swatch-dot" style="background:#F2E8D8;"></span><span>العاجي والبيج الدافئ</span></div>
-          <div class="swatch"><span class="swatch-dot" style="background:#A98763;"></span><span>السيبيا الأرشيفية</span></div>
-          <div class="swatch"><span class="swatch-dot" style="background:#5A1F2B;"></span><span>الأحمر الداكن</span></div>
-          <div class="swatch"><span class="swatch-dot" style="background:#241A16;"></span><span>البني الدافئ</span></div>
-          <div class="swatch"><span class="swatch-dot" style="background:#171514;"></span><span>الأسود الفحمي</span></div>
+          <div class="swatch"><span class="swatch-dot" style="background:#B08A45;"></span><span data-i18n="s15.sw1">الذهبي العتيق</span></div>
+          <div class="swatch"><span class="swatch-dot" style="background:#F2E8D8;"></span><span data-i18n="s15.sw2">العاجي والبيج الدافئ</span></div>
+          <div class="swatch"><span class="swatch-dot" style="background:#A98763;"></span><span data-i18n="s15.sw3">السيبيا الأرشيفية</span></div>
+          <div class="swatch"><span class="swatch-dot" style="background:#5A1F2B;"></span><span data-i18n="s15.sw4">الأحمر الداكن</span></div>
+          <div class="swatch"><span class="swatch-dot" style="background:#241A16;"></span><span data-i18n="s15.sw5">البني الدافئ</span></div>
+          <div class="swatch"><span class="swatch-dot" style="background:#171514;"></span><span data-i18n="s15.sw6">الأسود الفحمي</span></div>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 16 — PRODUCTION VISION
-         ====================================================================== -->
+    <!-- 16 — PRODUCTION VISION -->
     <section class="nz-section nz-section--brown" id="sec-16" data-sec="16" data-title="الرؤية الإنتاجية" data-nav="visual">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">16</span><span>الرؤية الإنتاجية</span></div>
-          <h2 class="section-title">الرؤية الإنتاجية</h2>
-          <p class="section-lead">يُنفذ البرنامج بأسلوب إنتاجي يجمع بين جودة الصورة وسلاسة السرد، مع توفير مرونة في المعالجة البصرية تسمح بتقديم حكايات متنوعة دون الحاجة إلى تغيير الشكل الإنتاجي الأساسي من حلقة إلى أخرى.</p>
+          <div class="section-kicker"><span class="section-num-pill">16</span><span data-i18n="s16.kicker">الرؤية الإنتاجية</span></div>
+          <h2 class="section-title" data-i18n="s16.title">الرؤية الإنتاجية</h2>
+          <p class="section-lead" data-i18n="s16.lead">يُنفذ البرنامج بأسلوب إنتاجي يجمع بين جودة الصورة وسلاسة السرد، مع توفير مرونة في المعالجة البصرية تسمح بتقديم حكايات متنوعة دون الحاجة إلى تغيير الشكل الإنتاجي الأساسي من حلقة إلى أخرى.</p>
         </div>
 
         <div class="grid-4">
-          <div class="archive-card"><div class="card-num">01</div><p>موقع تصوير أو استوديو رئيسي بتصميم مستوحى من أجواء الزمن الجميل.</p></div>
-          <div class="archive-card"><div class="card-num">02</div><p>ديكور بصري يعكس فكرة ألبوم الذكريات والأرشيف الفني.</p></div>
-          <div class="archive-card"><div class="card-num">03</div><p>تصوير المقدم باستخدام معالجة إضاءة سينمائية.</p></div>
-          <div class="archive-card"><div class="card-num">04</div><p>استخدام شاشات لعرض الصور والمقاطع الأرشيفية.</p></div>
-          <div class="archive-card"><div class="card-num">05</div><p>تصميم جرافيك وموشن خاص بالبرنامج.</p></div>
-          <div class="archive-card"><div class="card-num">06</div><p>مونتاج إيقاعي يحافظ على عنصر التشويق.</p></div>
-          <div class="archive-card"><div class="card-num">07</div><p>معالجة صوتية وموسيقية مناسبة لهوية البرنامج.</p></div>
+          <div class="archive-card"><div class="card-num">01</div><p data-i18n="s16.p1">موقع تصوير أو استوديو رئيسي بتصميم مستوحى من أجواء الزمن الجميل.</p></div>
+          <div class="archive-card"><div class="card-num">02</div><p data-i18n="s16.p2">ديكور بصري يعكس فكرة ألبوم الذكريات والأرشيف الفني.</p></div>
+          <div class="archive-card"><div class="card-num">03</div><p data-i18n="s16.p3">تصوير المقدم باستخدام معالجة إضاءة دافئة واحترافية.</p></div>
+          <div class="archive-card"><div class="card-num">04</div><p data-i18n="s16.p4">استخدام شاشات لعرض الصور والمقاطع الأرشيفية.</p></div>
+          <div class="archive-card"><div class="card-num">05</div><p data-i18n="s16.p5">تصميم جرافيك وموشن خاص بالبرنامج.</p></div>
+          <div class="archive-card"><div class="card-num">06</div><p data-i18n="s16.p6">مونتاج إيقاعي يحافظ على عنصر التشويق.</p></div>
+          <div class="archive-card"><div class="card-num">07</div><p data-i18n="s16.p7">معالجة صوتية وموسيقية مناسبة لهوية البرنامج.</p></div>
         </div>
 
-        <div class="archive-notice">
-          <strong>المرونة الإنتاجية:</strong> تُحدد التفاصيل التنفيذية النهائية وفق متطلبات المنصة والمعايير الفنية والإنتاجية المعتمدة لديها.
-        </div>
+        <div class="archive-notice" data-i18n="s16.note">المرونة الإنتاجية: تُحدد التفاصيل التنفيذية النهائية وفق متطلبات المنصة والمعايير الفنية والإنتاجية المعتمدة لديها.</div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 17 — DIGITAL CONTENT STRATEGY
-         ====================================================================== -->
+    <!-- 17 — DIGITAL CONTENT STRATEGY -->
     <section class="nz-section nz-section--charcoal" id="sec-17" data-sec="17" data-title="المحتوى الرقمي" data-nav="digital">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">17</span><span>استراتيجية المحتوى الرقمي (صيغ مقترحة)</span></div>
-          <h2 class="section-title">من الشاشة إلى المنصات الرقمية</h2>
-          <p class="section-lead">لا يقتصر المشروع على عرض الحلقات عبر منصة التلفزيون العربي، بل يمتد إلى إنتاج محتوى رقمي مصاحب يساعد على زيادة الانتشار والتفاعل مع الجمهور.</p>
+          <div class="section-kicker"><span class="section-num-pill">17</span><span data-i18n="s17.kicker">استراتيجية المحتوى الرقمي (صيغ مقترحة)</span></div>
+          <h2 class="section-title" data-i18n="s17.title">من الشاشة إلى المنصات الرقمية</h2>
+          <p class="section-lead" data-i18n="s17.lead">لا يقتصر المشروع على عرض الحلقات عبر منصة التلفزيون العربي، بل يمتد إلى إنتاج محتوى رقمي مصاحب يساعد على زيادة الانتشار والتفاعل مع الجمهور.</p>
         </div>
 
         <div class="grid-4">
-          <div class="archive-card"><div class="card-num">3 – 5 مقاطع</div><h3>مقاطع قصيرة من كل حلقة</h3><p>لأبرز الحكايات والمواقف المدهشة والمفارقات الطريفة.</p></div>
-          <div class="archive-card"><div class="card-num">صيغ عمودية</div><h3>Reels · Shorts · TikTok</h3><p>مقاطع قصيرة ومقاطع تشويقية قبل عرض كل حلقة.</p></div>
-          <div class="archive-card"><div class="card-num">بطاقات بصرية</div><h3>منشورات وصور أرشيفية</h3><p>منشورات معلوماتية عن النجوم وصور أرشيفية مصحوبة بحكايات قصيرة.</p></div>
-          <div class="archive-card"><div class="card-num">تفاعل مستمر</div><h3>أسئلة ومعلومات مفاجئة</h3><p>أسئلة تفاعلية للجمهور حول ذكرياتهم مع نجوم الزمن الجميل.</p></div>
+          <div class="archive-card"><div class="card-num" data-i18n="s17.d1k">3 – 5 مقاطع</div><h3 data-i18n="s17.d1t">مقاطع قصيرة من كل حلقة</h3><p data-i18n="s17.d1d">لأبرز الحكايات والمواقف المدهشة والمفارقات الطريفة.</p></div>
+          <div class="archive-card"><div class="card-num" data-i18n="s17.d2k">صيغ عمودية</div><h3 data-i18n="s17.d2t">Reels · Shorts · TikTok</h3><p data-i18n="s17.d2d">مقاطع قصيرة ومقاطع تشويقية قبل عرض كل حلقة.</p></div>
+          <div class="archive-card"><div class="card-num" data-i18n="s17.d3k">بطاقات بصرية</div><h3 data-i18n="s17.d3t">منشورات وصور أرشيفية</h3><p data-i18n="s17.d3d">منشورات معلوماتية عن النجوم وصور أرشيفية مصحوبة بحكايات قصيرة.</p></div>
+          <div class="archive-card"><div class="card-num" data-i18n="s17.d4k">تفاعل مستمر</div><h3 data-i18n="s17.d4t">أسئلة ومعلومات مفاجئة</h3><p data-i18n="s17.d4d">أسئلة تفاعلية للجمهور حول ذكرياتهم مع نجوم الزمن الجميل.</p></div>
         </div>
 
         <div class="digital-mockup-grid">
           <div class="phone-mockup-card">
             <div class="phone-mockup-media">
-              <img src="assets/archive/tahia-carioca.jpg" alt="نموذج مقطع ريلز مقترح" loading="lazy">
-              <span class="phone-mockup-tag">نموذج مقترح · Reels / Shorts</span>
+              <img src="assets/archive/tahia-carioca.jpg" alt="Tahiya Carioca" loading="lazy">
+              <span class="phone-mockup-tag" data-i18n="s17.mk1tag">نموذج مقترح · Reels / Shorts</span>
             </div>
             <div class="phone-mockup-body">
-              <h3 style="font-size:0.98rem;margin-bottom:4px;">مقطع قصير: «إطلالة تحية كاريوكا في كان»</h3>
-              <p style="font-size:0.82rem;color:var(--sepia);">صيغة عمودية سريعة (45–60 ثانية) تقتطع لحظة المفاجأة من الحلقة.</p>
+              <h3 style="font-size:0.98rem;margin-bottom:4px;" data-i18n="s17.mk1t">مقطع قصير: «إطلالة تحية كاريوكا في كان»</h3>
+              <p style="font-size:0.82rem;color:var(--sepia);" data-i18n="s17.mk1d">صيغة عمودية سريعة (45–60 ثانية) تقتطع لحظة المفاجأة من الحلقة.</p>
             </div>
           </div>
           <div class="phone-mockup-card">
             <div class="phone-mockup-media">
-              <img src="assets/archive/ismail-yassine.jpg" alt="نموذج بطاقة أرشيفية مقترحة" loading="lazy">
-              <span class="phone-mockup-tag">نموذج مقترح · بطاقة أرشيفية</span>
+              <img src="assets/archive/ismail-yassine.jpg" alt="Ismail Yassin" loading="lazy">
+              <span class="phone-mockup-tag" data-i18n="s17.mk2tag">نموذج مقترح · بطاقة أرشيفية</span>
             </div>
             <div class="phone-mockup-body">
-              <h3 style="font-size:0.98rem;margin-bottom:4px;">منشور «من ألبوم الذكريات»</h3>
-              <p style="font-size:0.82rem;color:var(--sepia);">صورة أرشيفية مصحوبة بحكاية قصيرة مهيأة للمشاركة والتفاعل.</p>
+              <h3 style="font-size:0.98rem;margin-bottom:4px;" data-i18n="s17.mk2t">منشور «من ألبوم الذكريات»</h3>
+              <p style="font-size:0.82rem;color:var(--sepia);" data-i18n="s17.mk2d">صورة أرشيفية مصحوبة بحكاية قصيرة مهيأة للمشاركة والتفاعل.</p>
             </div>
           </div>
           <div class="phone-mockup-card">
             <div class="phone-mockup-media">
-              <img src="assets/archive/umm-kulthum.jpg" alt="نموذج تفاعل جمهور مقترح" loading="lazy">
-              <span class="phone-mockup-tag">نموذج مقترح · سؤال تفاعلي</span>
+              <img src="assets/archive/umm-kulthum.jpg" alt="Umm Kulthum" loading="lazy">
+              <span class="phone-mockup-tag" data-i18n="s17.mk3tag">نموذج مقترح · سؤال تفاعلي</span>
             </div>
             <div class="phone-mockup-body">
-              <h3 style="font-size:0.98rem;margin-bottom:4px;">سؤال للجمهور: «ما أكثر حكاية فاجأتك؟»</h3>
-              <p style="font-size:0.82rem;color:var(--sepia);">مساحة تفاعلية تجمع ذكريات الجيلين عبر منصات التلفزيون العربي.</p>
+              <h3 style="font-size:0.98rem;margin-bottom:4px;" data-i18n="s17.mk3t">سؤال للجمهور: «ما أكثر حكاية فاجأتك؟»</h3>
+              <p style="font-size:0.82rem;color:var(--sepia);" data-i18n="s17.mk3d">مساحة تفاعلية تجمع ذكريات الجيلين عبر منصات التلفزيون العربي.</p>
             </div>
           </div>
         </div>
 
         <div class="signature-quote">
-          <p>«وبذلك يتحول البرنامج إلى مشروع محتوى متكامل، وليس مجرد حلقات تلفزيونية.»</p>
+          <p data-i18n="s17.quote">«وبذلك يتحول البرنامج إلى مشروع محتوى متكامل، وليس مجرد حلقات تلفزيونية.»</p>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 18 — TARGET AUDIENCE
-         ====================================================================== -->
+    <!-- 18 — TARGET AUDIENCE -->
     <section class="nz-section nz-section--brown" id="sec-18" data-sec="18" data-title="الجمهور المستهدف" data-nav="audience">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">18</span><span>الشرائح الجماهيرية</span></div>
-          <h2 class="section-title">الجمهور المستهدف</h2>
-          <p class="section-lead">يستفيد البرنامج من طبيعة موضوعاته القادرة على جذب أكثر من جيل في الوقت نفسه، من خلال الجمع بين الذكريات القديمة وطريقة العرض الحديثة.</p>
+          <div class="section-kicker"><span class="section-num-pill">18</span><span data-i18n="s18.kicker">الشرائح الجماهيرية</span></div>
+          <h2 class="section-title" data-i18n="s18.title">الجمهور المستهدف</h2>
+          <p class="section-lead" data-i18n="s18.lead">يستفيد البرنامج من طبيعة موضوعاته القادرة على جذب أكثر من جيل في الوقت نفسه، من خلال الجمع بين الذكريات القديمة وطريقة العرض الحديثة.</p>
         </div>
 
         <div class="grid-3">
-          <div class="archive-card"><div class="card-num">01</div><p>محبو السينما والفن المصري والعربي.</p></div>
-          <div class="archive-card"><div class="card-num">02</div><p>الجمهور الذي عاصر نجوم الزمن الجميل.</p></div>
-          <div class="archive-card"><div class="card-num">03</div><p>الشباب والأجيال الجديدة المهتمة بالتراث الفني.</p></div>
-          <div class="archive-card"><div class="card-num">04</div><p>المهتمون بالموسيقى والمسرح وتاريخ السينما.</p></div>
-          <div class="archive-card"><div class="card-num">05</div><p>مستخدمو منصات التواصل الاجتماعي الباحثون عن المحتوى الترفيهي والثقافي.</p></div>
+          <div class="archive-card"><div class="card-num">01</div><p data-i18n="s18.a1">محبو السينما والفن المصري والعربي.</p></div>
+          <div class="archive-card"><div class="card-num">02</div><p data-i18n="s18.a2">الجمهور الذي عاصر نجوم الزمن الجميل.</p></div>
+          <div class="archive-card"><div class="card-num">03</div><p data-i18n="s18.a3">الشباب والأجيال الجديدة المهتمة بالتراث الفني.</p></div>
+          <div class="archive-card"><div class="card-num">04</div><p data-i18n="s18.a4">المهتمون بالموسيقى والمسرح وتاريخ السينما.</p></div>
+          <div class="archive-card"><div class="card-num">05</div><p data-i18n="s18.a5">مستخدمو منصات التواصل الاجتماعي الباحثون عن المحتوى الترفيهي والثقافي.</p></div>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 19 — RESEARCH METHODOLOGY
-         ====================================================================== -->
+    <!-- 19 — RESEARCH METHODOLOGY -->
     <section class="nz-section nz-section--charcoal" id="sec-19" data-sec="19" data-title="البحث والتوثيق" data-nav="research">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">19</span><span>منهجية البحث والتحقق</span></div>
-          <h2 class="section-title">من الحكاية إلى المعلومة الموثقة</h2>
-          <p class="section-lead">نظرًا لاعتماد البرنامج على حكايات حقيقية مرتبطة بشخصيات فنية معروفة، فإن البحث والتوثيق يمثلان جزءًا أساسيًا من عملية إعداد الحلقات.</p>
+          <div class="section-kicker"><span class="section-num-pill">19</span><span data-i18n="s19.kicker">منهجية البحث والتحقق</span></div>
+          <h2 class="section-title" data-i18n="s19.title">من الحكاية إلى المعلومة الموثقة</h2>
+          <p class="section-lead" data-i18n="s19.lead">نظرًا لاعتماد البرنامج على حكايات حقيقية مرتبطة بشخصيات فنية معروفة، فإن البحث والتوثيق يمثلان جزءًا أساسيًا من عملية إعداد الحلقات.</p>
         </div>
 
         <div class="split-2">
           <div class="grid-2">
-            <div class="archive-card"><div class="card-num">01</div><p>الصحف والمجلات الفنية القديمة.</p></div>
-            <div class="archive-card"><div class="card-num">02</div><p>اللقاءات التلفزيونية والإذاعية المسجلة.</p></div>
-            <div class="archive-card"><div class="card-num">03</div><p>مذكرات النجوم والسير الذاتية.</p></div>
-            <div class="archive-card"><div class="card-num">04</div><p>الكتب والدراسات المتخصصة في تاريخ الفن.</p></div>
-            <div class="archive-card"><div class="card-num">05</div><p>الشهادات المنشورة للفنانين والمقربين.</p></div>
-            <div class="archive-card"><div class="card-num">06</div><p>المواد الأرشيفية الموثوقة.</p></div>
+            <div class="archive-card"><div class="card-num">01</div><p data-i18n="s19.r1">الصحف والمجلات الفنية القديمة.</p></div>
+            <div class="archive-card"><div class="card-num">02</div><p data-i18n="s19.r2">اللقاءات التلفزيونية والإذاعية المسجلة.</p></div>
+            <div class="archive-card"><div class="card-num">03</div><p data-i18n="s19.r3">مذكرات النجوم والسير الذاتية.</p></div>
+            <div class="archive-card"><div class="card-num">04</div><p data-i18n="s19.r4">الكتب والدراسات المتخصصة في تاريخ الفن.</p></div>
+            <div class="archive-card"><div class="card-num">05</div><p data-i18n="s19.r5">الشهادات المنشورة للفنانين والمقربين.</p></div>
+            <div class="archive-card"><div class="card-num">06</div><p data-i18n="s19.r6">المواد الأرشيفية الموثوقة.</p></div>
           </div>
-          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/editorial/press-archive.jpg" data-cap="مرجع بصري لأرشيف الصحف والمجلات والدوريات التاريخية" style="aspect-ratio:4/3;">
-            <img src="assets/archive/editorial/press-archive.jpg" alt="أرشيف الصحف والمجلات" loading="lazy">
-            <div class="archival-caption">مرجع بصري: أرشيف الصحف والمصادر التاريخية</div>
+          <div class="archival-photo-frame js-lightbox" data-src="assets/archive/editorial/press-archive.jpg" data-cap="Newspaper & Historical Archive Reference" style="aspect-ratio:4/3;">
+            <img src="assets/archive/editorial/press-archive.jpg" alt="Historical Press Archive" loading="lazy">
+            <div class="archival-caption" data-i18n="s19.imgCap">مرجع بصري: أرشيف الصحف والمصادر التاريخية</div>
           </div>
         </div>
 
-        <div class="archive-notice">
-          تخضع الحكايات للمراجعة قبل اعتمادها، مع التمييز بين الوقائع الموثقة والروايات المتداولة، وتجنب تقديم الشائعات أو المعلومات غير المؤكدة باعتبارها حقائق، كما تتم مراجعة المواد الأرشيفية وحقوق استخدامها وفق الأطر القانونية والتراخيص المتاحة.
-        </div>
+        <div class="archive-notice" data-i18n="s19.note">تخضع الحكايات للمراجعة قبل اعتمادها، مع التمييز بين الوقائع الموثقة والروايات المتداولة، وتجنب تقديم الشائعات أو المعلومات غير المؤكدة باعتبارها حقائق، كما تتم مراجعة المواد الأرشيفية وحقوق استخدامها وفق الأطر القانونية والتراخيص المتاحة.</div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 20 — DIFFERENTIATION (9 STRENGTHS)
-         ====================================================================== -->
+    <!-- 20 — DIFFERENTIATION -->
     <section class="nz-section nz-section--brown" id="sec-20" data-sec="20" data-title="عوامل التميز" data-nav="diff">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">20</span><span>نقاط القوة</span></div>
-          <h2 class="section-title">عوامل تميز البرنامج</h2>
+          <div class="section-kicker"><span class="section-num-pill">20</span><span data-i18n="s20.kicker">نقاط القوة</span></div>
+          <h2 class="section-title" data-i18n="s20.title">عوامل تميز البرنامج</h2>
         </div>
         <div class="grid-3" id="strengthsGrid"></div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 21 — FUTURE SEASONS
-         ====================================================================== -->
+    <!-- 21 — FUTURE SEASONS -->
     <section class="nz-section nz-section--charcoal" id="sec-21" data-sec="21" data-title="مستقبل البرنامج" data-nav="future">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">21</span><span>آفاق التطوير المقترحة</span></div>
-          <h2 class="section-title">مستقبل البرنامج وإمكانية تطوير المواسم</h2>
-          <p class="section-lead">يمتلك «نوستالجيا زمان» قابلية للتطوير إلى مواسم متعددة (أفكار مقترحة للتوسع المستقبلي)، مع الحفاظ على الفكرة الأساسية وتوسيع نطاق الحكايات والشخصيات:</p>
+          <div class="section-kicker"><span class="section-num-pill">21</span><span data-i18n="s21.kicker">آفاق التطوير المقترحة</span></div>
+          <h2 class="section-title" data-i18n="s21.title">مستقبل البرنامج وإمكانية تطوير المواسم</h2>
+          <p class="section-lead" data-i18n="s21.lead">يمتلك «نوستالجيا زمان» قابلية للتطوير إلى مواسم متعددة (أفكار مقترحة للتوسع المستقبلي)، مع الحفاظ على الفكرة الأساسية وتوسيع نطاق الحكايات والشخصيات:</p>
         </div>
 
         <div class="grid-3">
-          <div class="archive-card"><div class="card-num">موسم مقترح 01</div><h3>حكايات وأسرار السينما المصرية</h3></div>
-          <div class="archive-card"><div class="card-num">موسم مقترح 02</div><h3>أغرب قصص نجوم الغناء والموسيقى</h3></div>
-          <div class="archive-card"><div class="card-num">موسم مقترح 03</div><h3>حكايات من تاريخ المسرح العربي</h3></div>
-          <div class="archive-card"><div class="card-num">موسم مقترح 04</div><h3>قصص المنافسات الفنية بين النجوم</h3></div>
-          <div class="archive-card"><div class="card-num">موسم مقترح 05</div><h3>حكايات من تاريخ التلفزيون والبرامج القديمة</h3></div>
-          <div class="archive-card"><div class="card-num">موسم مقترح 06</div><h3>نجوم عرب وحكايات من خلف الكواليس</h3></div>
+          <div class="archive-card"><div class="card-num" data-i18n="s21.f1k">موسم مقترح 01</div><h3 data-i18n="s21.f1t">حكايات وأسرار السينما المصرية</h3></div>
+          <div class="archive-card"><div class="card-num" data-i18n="s21.f2k">موسم مقترح 02</div><h3 data-i18n="s21.f2t">أغرب قصص نجوم الغناء والموسيقى</h3></div>
+          <div class="archive-card"><div class="card-num" data-i18n="s21.f3k">موسم مقترح 03</div><h3 data-i18n="s21.f3t">حكايات من تاريخ المسرح العربي</h3></div>
+          <div class="archive-card"><div class="card-num" data-i18n="s21.f4k">موسم مقترح 04</div><h3 data-i18n="s21.f4t">قصص المنافسات الفنية بين النجوم</h3></div>
+          <div class="archive-card"><div class="card-num" data-i18n="s21.f5k">موسم مقترح 05</div><h3 data-i18n="s21.f5t">حكايات من تاريخ التلفزيون والبرامج القديمة</h3></div>
+          <div class="archive-card"><div class="card-num" data-i18n="s21.f6k">موسم مقترح 06</div><h3 data-i18n="s21.f6t">نجوم عرب وحكايات من خلف الكواليس</h3></div>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         SECTION 22 — PROJECT FACT SHEET
-         ====================================================================== -->
+    <!-- 22 — PROJECT FACT SHEET -->
     <section class="nz-section nz-section--brown" id="sec-22" data-sec="22" data-title="بطاقة المشروع" data-nav="future">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker"><span class="section-num-pill">22</span><span>ملخص بيانات المشروع</span></div>
-          <h2 class="section-title">بطاقة المشروع</h2>
+          <div class="section-kicker"><span class="section-num-pill">22</span><span data-i18n="s22.kicker">ملخص بيانات المشروع</span></div>
+          <h2 class="section-title" data-i18n="s22.title">بطاقة المشروع</h2>
         </div>
 
         <table class="fact-table">
           <tbody>
-            <tr><th>اسم البرنامج</th><td>نوستالجيا زمان</td></tr>
-            <tr><th>الشعار</th><td>حكايات لم تُروَ عن نجوم الزمن الجميل</td></tr>
-            <tr><th>نوع البرنامج</th><td>ترفيهي – ثقافي – فني</td></tr>
-            <tr><th>المنصة المستهدفة</th><td>التلفزيون العربي</td></tr>
-            <tr><th>الجهة المنتجة</th><td><span class="latin">ProMedia</span> للإنتاج الإعلامي والتسويق</td></tr>
-            <tr><th>مقدم البرنامج</th><td>محمود مهدي أو محمد طاهر (مقترحان غير مؤكدين بعد)</td></tr>
-            <tr><th>الموسم</th><td>الأول</td></tr>
-            <tr><th>عدد الحلقات</th><td>10 حلقات</td></tr>
-            <tr><th>مدة الحلقة</th><td>30 دقيقة</td></tr>
-            <tr><th>اللغة</th><td>العربية</td></tr>
-            <tr><th>الفئة المستهدفة</th><td>الجمهور العربي بمختلف أجياله</td></tr>
-            <tr><th>طبيعة المحتوى</th><td>حلقات تلفزيونية ومحتوى رقمي مصاحب</td></tr>
+            <tr><th data-i18n="s22.r1k">اسم البرنامج</th><td data-i18n="s22.r1v">نوستالجيا زمان</td></tr>
+            <tr><th data-i18n="s22.r2k">الشعار</th><td data-i18n="s22.r2v">حكايات لم تُروَ عن نجوم الزمن الجميل</td></tr>
+            <tr><th data-i18n="s22.r3k">نوع البرنامج</th><td data-i18n="s22.r3v">ترفيهي – ثقافي – فني</td></tr>
+            <tr><th data-i18n="s22.r4k">المنصة المستهدفة</th><td data-i18n="s22.r4v">التلفزيون العربي</td></tr>
+            <tr><th data-i18n="s22.r5k">الجهة المنتجة</th><td data-i18n="s22.r5v">ProMedia للإنتاج الإعلامي والتسويق</td></tr>
+            <tr><th data-i18n="s22.r6k">مقدم البرنامج</th><td data-i18n="s22.r6v">محمود مهدي أو محمد طاهر (مقترحان غير مؤكدين بعد)</td></tr>
+            <tr><th data-i18n="s22.r7k">الموسم</th><td data-i18n="s22.r7v">الأول</td></tr>
+            <tr><th data-i18n="s22.r8k">عدد الحلقات</th><td data-i18n="s22.r8v">10 حلقات</td></tr>
+            <tr><th data-i18n="s22.r9k">مدة الحلقة</th><td data-i18n="s22.r9v">30 دقيقة</td></tr>
+            <tr><th data-i18n="s22.r10k">اللغة</th><td data-i18n="s22.r10v">العربية</td></tr>
+            <tr><th data-i18n="s22.r11k">الفئة المستهدفة</th><td data-i18n="s22.r11v">الجمهور العربي بمختلف أجياله</td></tr>
+            <tr><th data-i18n="s22.r12k">طبيعة المحتوى</th><td data-i18n="s22.r12v">حلقات تلفزيونية ومحتوى رقمي مصاحب</td></tr>
           </tbody>
         </table>
       </div>
@@ -918,80 +777,41 @@
 
     <div class="film-strip-bar" aria-hidden="true"></div>
 
-    <!-- ======================================================================
-         SECTION 23 — FINAL CLOSING
-         ====================================================================== -->
+    <!-- 23 — FINAL CLOSING -->
     <section class="nz-section nz-section--burgundy" id="sec-23" data-sec="23" data-title="الخاتمة" data-nav="closing" style="text-align:center;">
       <div class="container">
         <div style="max-width:860px;margin:0 auto;">
-          <div class="section-kicker" style="justify-content:center;"><span class="section-num-pill">23</span><span>الرسالة الختامية</span></div>
+          <div class="section-kicker" style="justify-content:center;"><span class="section-num-pill">23</span><span data-i18n="s23.kicker">الرسالة الختامية</span></div>
 
-          <p class="section-lead" style="margin:0 auto 18px;">
-            النجوم الذين أحببناهم لم يكونوا مجرد وجوه على الشاشة، بل كانوا أشخاصًا لديهم حكايات ومواقف وطباع وتفاصيل إنسانية لا تقل إثارة عن أعمالهم الفنية. من قصص الحب والصداقات إلى المنافسات والمواقف الغريبة، ومن كواليس الأفلام إلى اللحظات التي لم تسجلها الكاميرات، هناك دائمًا جانب آخر يستحق أن نكتشفه.
-          </p>
-          <p class="section-lead" style="margin:0 auto 28px;">
-            «نوستالجيا زمان» يعيد اكتشاف هؤلاء النجوم من زاوية مختلفة، ويقدم للمشاهد فرصة للضحك والدهشة والتعرف على تفاصيل جديدة من تاريخ الفن.
-          </p>
+          <p class="section-lead" style="margin:0 auto 18px;" data-i18n="s23.p1">النجوم الذين أحببناهم لم يكونوا مجرد وجوه على الشاشة، بل كانوا أشخاصًا لديهم حكايات ومواقف وطباع وتفاصيل إنسانية لا تقل إثارة عن أعمالهم الفنية. من قصص الحب والصداقات إلى المنافسات والمواقف الغريبة، ومن كواليس الأفلام إلى اللحظات التي لم تسجلها الكاميرات، هناك دائمًا جانب آخر يستحق أن نكتشفه.</p>
+          <p class="section-lead" style="margin:0 auto 28px;" data-i18n="s23.p2">«نوستالجيا زمان» يعيد اكتشاف هؤلاء النجوم من زاوية مختلفة، ويقدم للمشاهد فرصة للضحك والدهشة والتعرف على تفاصيل جديدة من تاريخ الفن.</p>
 
-          <div class="digital-mockup-grid">
-          <div class="phone-mockup-card">
-            <div class="phone-mockup-media">
-              <img src="assets/archive/tahia-carioca.jpg" alt="نموذج مقطع ريلز مقترح" loading="lazy">
-              <span class="phone-mockup-tag">نموذج مقترح · Reels / Shorts</span>
-            </div>
-            <div class="phone-mockup-body">
-              <h3 style="font-size:0.98rem;margin-bottom:4px;">مقطع قصير: «إطلالة تحية كاريوكا في كان»</h3>
-              <p style="font-size:0.82rem;color:var(--sepia);">صيغة عمودية سريعة (45–60 ثانية) تقتطع لحظة المفاجأة من الحلقة.</p>
-            </div>
-          </div>
-          <div class="phone-mockup-card">
-            <div class="phone-mockup-media">
-              <img src="assets/archive/ismail-yassine.jpg" alt="نموذج بطاقة أرشيفية مقترحة" loading="lazy">
-              <span class="phone-mockup-tag">نموذج مقترح · بطاقة أرشيفية</span>
-            </div>
-            <div class="phone-mockup-body">
-              <h3 style="font-size:0.98rem;margin-bottom:4px;">منشور «من ألبوم الذكريات»</h3>
-              <p style="font-size:0.82rem;color:var(--sepia);">صورة أرشيفية مصحوبة بحكاية قصيرة مهيأة للمشاركة والتفاعل.</p>
-            </div>
-          </div>
-          <div class="phone-mockup-card">
-            <div class="phone-mockup-media">
-              <img src="assets/archive/umm-kulthum.jpg" alt="نموذج تفاعل جمهور مقترح" loading="lazy">
-              <span class="phone-mockup-tag">نموذج مقترح · سؤال تفاعلي</span>
-            </div>
-            <div class="phone-mockup-body">
-              <h3 style="font-size:0.98rem;margin-bottom:4px;">سؤال للجمهور: «ما أكثر حكاية فاجأتك؟»</h3>
-              <p style="font-size:0.82rem;color:var(--sepia);">مساحة تفاعلية تجمع ذكريات الجيلين عبر منصات التلفزيون العربي.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="signature-quote">
-            <p>«لأن بعض الحكايات تظل حاضرة في الذاكرة، حتى لو لم تظهر يومًا على الشاشة.»</p>
+          <div class="signature-quote">
+            <p data-i18n="s23.quote">«لأن بعض الحكايات تظل حاضرة في الذاكرة، حتى لو لم تظهر يومًا على الشاشة.»</p>
           </div>
 
-          <h2 class="opening-title" style="font-size:clamp(2.4rem,5vw,3.8rem);margin-top:26px;">نوستالجيا زمان</h2>
-          <p class="opening-tagline" style="margin-bottom:32px;">النجوم كما لم تعرفوهم من قبل.</p>
+          <h2 class="opening-title" style="font-size:clamp(2.4rem,5vw,3.8rem);margin-top:26px;" data-i18n="s23.title">نوستالجيا زمان</h2>
+          <p class="opening-tagline" style="margin-bottom:32px;" data-i18n="s23.sub">النجوم كما لم تعرفوهم من قبل.</p>
 
           <div class="cobrand-row" style="margin-bottom:26px;">
             <div class="logo-frame">
               <div class="logo-box logo-box--white" style="width:190px;height:86px;">
                 <img src="assets/logos/promedia-logo.jpeg" alt="ProMedia" style="max-height:58px;">
               </div>
-              <span class="logo-caption">مقدم من: <span class="latin">ProMedia</span> للإنتاج الإعلامي والتسويق</span>
+              <span class="logo-caption" data-i18n="s23.pm">مقدم من: ProMedia للإنتاج الإعلامي والتسويق</span>
             </div>
             <div class="cobrand-sep" aria-hidden="true"></div>
             <div class="logo-frame">
               <div class="logo-box logo-box--alaraby" style="width:190px;height:86px;">
-                <img src="assets/logos/alaraby-logo.webp" alt="التلفزيون العربي" style="max-height:58px;">
+                <img src="assets/logos/alaraby-logo.webp" alt="Alaraby TV" style="max-height:58px;">
               </div>
-              <span class="logo-caption">إلى: منصة التلفزيون العربي</span>
+              <span class="logo-caption" data-i18n="s23.ar">إلى: منصة التلفزيون العربي</span>
             </div>
           </div>
 
           <a href="#sec-01" class="btn-outline">
             <i class="fa-solid fa-arrow-up"></i>
-            <span>العودة إلى بداية العرض</span>
+            <span data-i18n="s23.back">العودة إلى بداية العرض</span>
           </a>
         </div>
       </div>
@@ -1009,6 +829,7 @@
   </div>
 
   <script src="js/data.js"></script>
+  <script src="js/i18n-en.js"></script>
   <script src="js/video-player.js"></script>
   <script src="js/main.js"></script>
 </body>

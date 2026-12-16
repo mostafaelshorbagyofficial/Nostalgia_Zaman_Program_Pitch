@@ -1,0 +1,70 @@
+{
+  "project": "نوستالجيا زمان (Nostalgia Zaman) — ProMedia × Alaraby TV",
+  "sourceFolder": "C:\\Users\\hp\\Downloads\\زمان",
+  "inventory": [
+    {
+      "originalFilename": "download.webp",
+      "type": "image/webp",
+      "purpose": "Official Alaraby TV (العربي+) platform logo",
+      "usable": true,
+      "projectPath": "assets/logos/alaraby-logo.webp",
+      "placement": "Section 01 Opening, Section 23 Final Closing"
+    },
+    {
+      "originalFilename": "WhatsApp Image 2026-11-20 at 1.51.30 PM.jpeg",
+      "type": "image/jpeg",
+      "purpose": "Official ProMedia logo",
+      "usable": true,
+      "projectPath": "assets/logos/promedia-logo.jpeg",
+      "placement": "Section 01 Opening, Section 02 ProMedia Intro, Section 23 Final Closing"
+    },
+    {
+      "originalFilename": "WhatsApp Video 2026-12-15 at 12.25.50 AM.mp4",
+      "type": "video/mp4",
+      "purpose": "Official ProMedia promotional showreel (01:19)",
+      "usable": true,
+      "projectPath": "assets/media/promedia-showreel.mp4",
+      "placement": "Section 02 Embedded HTML5 Video Player"
+    },
+    {
+      "originalFilename": "WhatsApp Image 2026-12-16 at 11.01.00 PM.jpeg",
+      "type": "image/jpeg",
+      "purpose": "Official YouTube channel screenshot — Mahmoud Mahdy (@FilmGamed)",
+      "usable": true,
+      "projectPath": "assets/presenters/filmgamed-channel-ref.jpeg",
+      "placement": "Section 04 Presenter Option A reference & lightbox"
+    },
+    {
+      "originalFilename": "WhatsApp Image 2026-12-16 at 11.02.37 PM.jpeg",
+      "type": "image/jpeg",
+      "purpose": "Official YouTube channel screenshot — Mohamed Taher (@mohamedtaherreviews)",
+      "usable": true,
+      "projectPath": "assets/presenters/mohamedtaher-channel-ref.jpeg",
+      "placement": "Section 04 Presenter Option B reference & lightbox"
+    },
+    {
+      "originalFilename": "Extracted from youtube.com/@FilmGamed/about",
+      "type": "image/jpeg",
+      "purpose": "Official Film Gamed avatar & channel banner featuring Mahmoud Mahdy",
+      "usable": true,
+      "projectPath": "assets/presenters/mahmoud-mahdy-avatar.jpg & mahmoud-mahdy-banner.jpg",
+      "placement": "Section 04 Presenter Option A Profile"
+    },
+    {
+      "originalFilename": "Extracted from youtube.com/@mohamedtaherreviews/about",
+      "type": "image/jpeg",
+      "purpose": "Official high-resolution portrait of Mohamed Taher",
+      "usable": true,
+      "projectPath": "assets/presenters/mohamed-taher-avatar.jpg",
+      "placement": "Section 04 Presenter Option B Profile"
+    },
+    {
+      "originalFilename": "Authentic Classic Cinema Reference Portraits (Wikipedia/Wikimedia)",
+      "type": "image/jpeg",
+      "purpose": "Baligh Hamdi, Warda, Tahia Carioca, Umm Kulthum, Ismail Yassine, Abdel Halim Hafez, 35mm Film Reel",
+      "usable": true,
+      "projectPath": "assets/archive/*",
+      "placement": "Section 02 Poster, Section 05 Summary, Section 11 Stories, Section 13 Pilot Episode, Section 15 Visual Identity"
+    }
+  ]
+}

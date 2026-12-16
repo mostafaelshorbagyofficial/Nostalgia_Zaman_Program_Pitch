@@ -1,0 +1,50 @@
+/* ==========================================================================
+   NOSTALGIA ZAMAN (نوستالجيا زمان) — ProMedia × Alaraby TV
+   Vintage Cinema Archive Design Tokens
+   ========================================================================== */
+
+:root {
+  /* Core Palette: Antique Gold, Warm Ivory, Sepia, Deep Burgundy, Deep Brown, Charcoal */
+  --bg-charcoal: #171514;
+  --bg-deep-brown: #241A16;
+  --bg-card: #1F1815;
+  --bg-card-elevated: #281F1B;
+  --border-gold: rgba(176, 138, 69, 0.24);
+  --border-gold-strong: rgba(176, 138, 69, 0.48);
+
+  --antique-gold: #B08A45;
+  --antique-gold-light: #D6B472;
+  --antique-gold-soft: rgba(176, 138, 69, 0.14);
+  --warm-ivory: #F2E8D8;
+  --warm-ivory-muted: rgba(242, 232, 216, 0.78);
+  --sepia: #A98763;
+  --burgundy: #5A1F2B;
+  --burgundy-light: #8A3244;
+  --burgundy-soft: rgba(90, 31, 43, 0.35);
+
+  /* Typography */
+  --font-display: 'Amiri', Georgia, serif;
+  --font-ar: 'IBM Plex Sans Arabic', system-ui, -apple-system, sans-serif;
+  --font-latin: 'Plus Jakarta Sans', system-ui, sans-serif;
+
+  /* Scale */
+  --text-display: clamp(2.8rem, 6.2vw, 4.9rem);
+  --text-h1: clamp(1.95rem, 3.8vw, 3.1rem);
+  --text-h2: clamp(1.5rem, 2.7vw, 2.25rem);
+  --text-h3: clamp(1.08rem, 1.45vw, 1.24rem);
+  --text-lead: clamp(1rem, 1.3vw, 1.15rem);
+  --text-body: 0.95rem;
+  --text-small: 0.82rem;
+
+  /* Layout */
+  --nav-height: 66px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --container-max: 1220px;
+  --section-pad: clamp(68px, 8vw, 106px);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --shadow-archive: 0 22px 60px rgba(0, 0, 0, 0.45);
+  --transition: 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
